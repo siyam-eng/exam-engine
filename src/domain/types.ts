@@ -100,6 +100,12 @@ export interface HistoryEntry {
   isRetryAttempt?: boolean;
 }
 
+export interface SavedCustomExam {
+  id: string;
+  exam: Exam;
+  addedAt: number;
+}
+
 export interface ValidationIssue {
   path: string;
   message: string;

@@ -1,8 +1,17 @@
 import type { HistoryEntry } from '../domain/types';
+import {
+  APP_DB_NAME,
+  APP_DB_VERSION,
+  HISTORY_STORE_NAME,
+  formatError,
+  openAppDb,
+  requestToPromise,
+  waitForTransaction,
+} from './indexedDb';
 
-export const HISTORY_DB_NAME = 'exam-engine-db';
-export const HISTORY_STORE_NAME = 'history';
-export const HISTORY_DB_VERSION = 1;
+export const HISTORY_DB_NAME = APP_DB_NAME;
+export { HISTORY_STORE_NAME };
+export const HISTORY_DB_VERSION = APP_DB_VERSION;
 export const MAX_HISTORY_ENTRIES = 15;
 
 export interface HistoryListResult {
@@ -24,55 +33,6 @@ export interface HistoryMutationResult {
   error?: string;
 }
 
-function getIndexedDBFactory(): IDBFactory | null {
-  try {
-    if (typeof globalThis !== 'undefined' && globalThis.indexedDB) {
-      return globalThis.indexedDB;
-    }
-    return null;
-  } catch {
-    return null;
-  }
-}
-
-function openHistoryDb(): Promise<IDBDatabase> {
-  return new Promise((resolve, reject) => {
-    const factory = getIndexedDBFactory();
-    if (!factory) {
-      reject(new Error('IndexedDB is not available in this browser environment.'));
-      return;
-    }
-
-    let request: IDBOpenDBRequest;
-    try {
-      request = factory.open(HISTORY_DB_NAME, HISTORY_DB_VERSION);
-    } catch (error) {
-      reject(error instanceof Error ? error : new Error(String(error)));
-      return;
-    }
-
-    request.onupgradeneeded = () => {
-      const db = request.result;
-      if (!db.objectStoreNames.contains(HISTORY_STORE_NAME)) {
-        const store = db.createObjectStore(HISTORY_STORE_NAME, { keyPath: 'id' });
-        store.createIndex('submittedAt', 'submittedAt', { unique: false });
-      }
-    };
-
-    request.onsuccess = () => {
-      resolve(request.result);
-    };
-
-    request.onerror = () => {
-      reject(request.error ?? new Error('Failed to open IndexedDB history store.'));
-    };
-
-    request.onblocked = () => {
-      reject(new Error('IndexedDB open request was blocked.'));
-    };
-  });
-}
-
 function sortNewestFirst(entries: HistoryEntry[]): HistoryEntry[] {
   return [...entries].sort((a, b) => {
     if (b.submittedAt !== a.submittedAt) {
@@ -82,30 +42,10 @@ function sortNewestFirst(entries: HistoryEntry[]): HistoryEntry[] {
   });
 }
 
-function requestToPromise<T>(request: IDBRequest<T>): Promise<T> {
-  return new Promise((resolve, reject) => {
-    request.onsuccess = () => resolve(request.result);
-    request.onerror = () =>
-      reject(request.error ?? new Error('IndexedDB request failed.'));
-  });
-}
-
-function waitForTransaction(tx: IDBTransaction): Promise<void> {
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error ?? new Error('IndexedDB transaction failed.'));
-    tx.onabort = () => reject(tx.error ?? new Error('IndexedDB transaction aborted.'));
-  });
-}
-
-function formatError(error: unknown): string {
-  return error instanceof Error ? error.message : String(error);
-}
-
 export async function listHistory(): Promise<HistoryListResult> {
   let db: IDBDatabase | null = null;
   try {
-    db = await openHistoryDb();
+    db = await openAppDb();
     const tx = db.transaction(HISTORY_STORE_NAME, 'readonly');
     const store = tx.objectStore(HISTORY_STORE_NAME);
     const rawEntries = (await requestToPromise(store.getAll())) as HistoryEntry[];
@@ -128,7 +68,7 @@ export async function listHistory(): Promise<HistoryListResult> {
 export async function getHistoryEntry(id: string): Promise<HistoryItemResult> {
   let db: IDBDatabase | null = null;
   try {
-    db = await openHistoryDb();
+    db = await openAppDb();
     const tx = db.transaction(HISTORY_STORE_NAME, 'readonly');
     const store = tx.objectStore(HISTORY_STORE_NAME);
     const found = (await requestToPromise(store.get(id))) as HistoryEntry | undefined;
@@ -153,7 +93,7 @@ export async function saveHistoryEntry(
 ): Promise<HistoryMutationResult> {
   let db: IDBDatabase | null = null;
   try {
-    db = await openHistoryDb();
+    db = await openAppDb();
     const tx = db.transaction(HISTORY_STORE_NAME, 'readwrite');
     const store = tx.objectStore(HISTORY_STORE_NAME);
 
@@ -190,7 +130,7 @@ export async function saveHistoryEntry(
 export async function deleteHistoryEntry(id: string): Promise<HistoryMutationResult> {
   let db: IDBDatabase | null = null;
   try {
-    db = await openHistoryDb();
+    db = await openAppDb();
     const tx = db.transaction(HISTORY_STORE_NAME, 'readwrite');
     const store = tx.objectStore(HISTORY_STORE_NAME);
     await requestToPromise(store.delete(id));
@@ -213,7 +153,7 @@ export async function deleteHistoryEntry(id: string): Promise<HistoryMutationRes
 export async function clearHistory(): Promise<HistoryMutationResult> {
   let db: IDBDatabase | null = null;
   try {
-    db = await openHistoryDb();
+    db = await openAppDb();
     const tx = db.transaction(HISTORY_STORE_NAME, 'readwrite');
     const store = tx.objectStore(HISTORY_STORE_NAME);
     await requestToPromise(store.clear());

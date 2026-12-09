@@ -5,12 +5,84 @@ export interface FocusExamMeta {
   slug: string;
   label: string;
   subjectGroup: string;
+  subjects: string[];
+  questionCount?: number;
+  durationMinutes?: number;
+  passageCount?: number;
 }
 
 export interface FocusExamRegistry {
   exams: readonly FocusExamMeta[];
   loadFocusExam: (slug: string) => Promise<ParseExamResult>;
 }
+
+interface StaticExamCatalogEntry {
+  label: string;
+  subjectGroup: string;
+  subjects: string[];
+  questionCount: number;
+  durationMinutes: number;
+  passageCount: number;
+}
+
+const KNOWN_FOCUS_CATALOG: Record<string, StaticExamCatalogEntry> = {
+  'bangla-paper-final-1': {
+    label: 'Focus Bangla Paper Final 01',
+    subjectGroup: 'Bangla',
+    subjects: ['Bangla'],
+    questionCount: 60,
+    durationMinutes: 45,
+    passageCount: 0,
+  },
+  'bangla-paper-final-2': {
+    label: 'Focus Bangla Paper Final 02',
+    subjectGroup: 'Bangla',
+    subjects: ['Bangla'],
+    questionCount: 60,
+    durationMinutes: 45,
+    passageCount: 0,
+  },
+  'english-paper-final-1': {
+    label: 'Focus English Paper Final 01',
+    subjectGroup: 'English',
+    subjects: ['English'],
+    questionCount: 60,
+    durationMinutes: 45,
+    passageCount: 1,
+  },
+  'english-paper-final-2': {
+    label: 'Focus English Paper Final 02',
+    subjectGroup: 'English',
+    subjects: ['English'],
+    questionCount: 60,
+    durationMinutes: 45,
+    passageCount: 1,
+  },
+  'english-subject-final': {
+    label: 'Focus English Subject Final',
+    subjectGroup: 'English',
+    subjects: ['English'],
+    questionCount: 60,
+    durationMinutes: 45,
+    passageCount: 1,
+  },
+  'gk-paper-final-1': {
+    label: 'Focus GK Paper Final 01 (বাংলাদেশ বিষয়াবলি)',
+    subjectGroup: 'General Knowledge',
+    subjects: ['General Knowledge'],
+    questionCount: 100,
+    durationMinutes: 80,
+    passageCount: 0,
+  },
+  'gk-paper-final-2': {
+    label: 'Focus GK Paper Final 02 (আন্তর্জাতিক বিষয়াবলি)',
+    subjectGroup: 'General Knowledge',
+    subjects: ['General Knowledge'],
+    questionCount: 100,
+    durationMinutes: 80,
+    passageCount: 0,
+  },
+};
 
 const SUBJECT_ORDER: Record<string, number> = {
   Bangla: 0,
@@ -71,11 +143,27 @@ export function createFocusExamRegistry(
     const slug = extractSlugFromPath(modulePath);
     if (!slug || loaderBySlug.has(slug)) continue;
     loaderBySlug.set(slug, loader);
-    metas.push({
-      slug,
-      label: formatSlugLabel(slug),
-      subjectGroup: inferSubjectGroup(slug),
-    });
+
+    const known = KNOWN_FOCUS_CATALOG[slug];
+    if (known) {
+      metas.push({
+        slug,
+        label: known.label,
+        subjectGroup: known.subjectGroup,
+        subjects: known.subjects,
+        questionCount: known.questionCount,
+        durationMinutes: known.durationMinutes,
+        passageCount: known.passageCount,
+      });
+    } else {
+      const inferredGroup = inferSubjectGroup(slug);
+      metas.push({
+        slug,
+        label: formatSlugLabel(slug),
+        subjectGroup: inferredGroup,
+        subjects: [inferredGroup],
+      });
+    }
   }
 
   metas.sort(compareFocusExams);
@@ -114,7 +202,6 @@ export function createFocusExamRegistry(
       return parseExamJson(raw);
     }
 
-    // Handle default-exported JSON object modules gracefully as well
     if (
       typeof raw === 'object' &&
       raw !== null &&

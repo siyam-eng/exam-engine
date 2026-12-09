@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { loadFocusExam } from './data/focusExams';
 import { stripAnswerSecrets } from './domain/parser';
 import { buildRetryExam, scoreAttempt } from './domain/scoring';
 import { createDeadline, getTimeTakenSeconds, isExpired } from './domain/timer';
@@ -9,6 +10,8 @@ import type {
   ExamOverrides,
   HistoryEntry,
   OptionLabelStyle,
+  SavedCustomExam,
+  ValidationIssue,
 } from './domain/types';
 import {
   clearActiveAttempt,
@@ -19,6 +22,11 @@ import {
   saveActiveResult,
 } from './storage/activeAttempt';
 import {
+  deleteCustomExam,
+  listCustomExams,
+  saveCustomExam,
+} from './storage/customExamsDb';
+import {
   clearHistory,
   deleteHistoryEntry,
   listHistory,
@@ -28,11 +36,11 @@ import { ExamView } from './views/ExamView';
 import { ResultView } from './views/ResultView';
 import { SetupView, type StagedExamState } from './views/SetupView';
 
-function createAttemptId(): string {
+function createUniqueId(prefix: string): string {
   if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
     return crypto.randomUUID();
   }
-  return `attempt-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+  return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
 }
 
 function scrollToTopInstant(): void {
@@ -137,6 +145,12 @@ export function App() {
   );
   const [stagedExam, setStagedExam] = useState<StagedExamState | null>(null);
 
+  const [customExams, setCustomExams] = useState<SavedCustomExam[]>([]);
+  const [customExamsLoading, setCustomExamsLoading] = useState(true);
+  const [customExamSaveWarning, setCustomExamSaveWarning] = useState<string | null>(
+    null,
+  );
+
   const [historyEntries, setHistoryEntries] = useState<HistoryEntry[]>([]);
   const [historyAvailable, setHistoryAvailable] = useState(true);
   const [historyLoading, setHistoryLoading] = useState(true);
@@ -156,6 +170,12 @@ export function App() {
     setHistoryLoading(false);
   }, []);
 
+  const refreshCustomExams = useCallback(async () => {
+    const res = await listCustomExams();
+    setCustomExams(res.exams);
+    setCustomExamsLoading(false);
+  }, []);
+
   const persistHistoryEntry = useCallback(
     async (entry: HistoryEntry) => {
       const res = await saveHistoryEntry(entry);
@@ -172,7 +192,7 @@ export function App() {
     [refreshHistory],
   );
 
-  // Initial History load + persist auto-submitted Attempt if expired while away
+  // Initial History + Custom Exams load + persist auto-submitted Attempt if expired while away
   useEffect(() => {
     let cancelled = false;
 
@@ -191,12 +211,19 @@ export function App() {
         }
       }
 
-      const listRes = await listHistory();
+      const [historyRes, customRes] = await Promise.all([
+        listHistory(),
+        listCustomExams(),
+      ]);
+
       if (!cancelled) {
-        setHistoryEntries(listRes.entries);
-        setHistoryAvailable(listRes.available);
-        setHistoryError(listRes.error);
+        setHistoryEntries(historyRes.entries);
+        setHistoryAvailable(historyRes.available);
+        setHistoryError(historyRes.error);
         setHistoryLoading(false);
+
+        setCustomExams(customRes.exams);
+        setCustomExamsLoading(false);
       }
     }
 
@@ -212,6 +239,72 @@ export function App() {
     [activeAttempt?.exam],
   );
 
+  const stageLoadedExam = useCallback(
+    (exam: Exam, overrides?: Partial<ExamOverrides>, isRetry = false) => {
+      setStagedExam({
+        exam,
+        overrides: {
+          durationMinutes: overrides?.durationMinutes ?? exam.durationMinutes,
+          negativeMark: overrides?.negativeMark ?? exam.negativeMark,
+          ...(overrides?.optionLabelStyle
+            ? { optionLabelStyle: overrides.optionLabelStyle }
+            : {}),
+        },
+        isRetryAttempt: isRetry,
+      });
+    },
+    [],
+  );
+
+  const handleStageExam = useCallback((staged: StagedExamState | null) => {
+    if (staged === null) {
+      setCustomExamSaveWarning(null);
+    }
+    setStagedExam(staged);
+  }, []);
+
+  const handleSelectFocusExam = useCallback(
+    async (slug: string): Promise<ValidationIssue[]> => {
+      setCustomExamSaveWarning(null);
+      const result = await loadFocusExam(slug);
+      if (result.ok) {
+        stageLoadedExam(result.exam);
+        return [];
+      }
+      return result.issues;
+    },
+    [stageLoadedExam],
+  );
+
+  const handleImportCustomExam = useCallback(
+    async (exam: Exam) => {
+      const entry: SavedCustomExam = {
+        id: createUniqueId('custom-exam'),
+        exam,
+        addedAt: Date.now(),
+      };
+      const saveRes = await saveCustomExam(entry);
+      if (saveRes.ok) {
+        setCustomExamSaveWarning(null);
+        await refreshCustomExams();
+      } else {
+        setCustomExamSaveWarning(
+          'Could not save this Custom Exam permanently (IndexedDB unavailable). You can still start this one-off Attempt now.',
+        );
+      }
+      stageLoadedExam(exam);
+    },
+    [refreshCustomExams, stageLoadedExam],
+  );
+
+  const handleDeleteCustomExam = useCallback(
+    async (id: string) => {
+      await deleteCustomExam(id);
+      await refreshCustomExams();
+    },
+    [refreshCustomExams],
+  );
+
   const startFreshAttempt = useCallback(
     (exam: Exam, overrides: ExamOverrides, isRetryAttempt?: boolean) => {
       const startedAt = Date.now();
@@ -221,7 +314,7 @@ export function App() {
         optionLabelStyle: overrides.optionLabelStyle ?? 'auto',
       };
       const attempt: ActiveAttempt = {
-        attemptId: createAttemptId(),
+        attemptId: createUniqueId('attempt'),
         exam,
         overrides: normalizedOverrides,
         startedAt,
@@ -236,6 +329,7 @@ export function App() {
       activeAttemptRef.current = attempt;
       setActiveResult(null);
       setHistorySaveWarning(null);
+      setCustomExamSaveWarning(null);
       setStagedExam(null);
       setActiveAttempt(attempt);
       scrollToTopInstant();
@@ -345,7 +439,8 @@ export function App() {
     setHistorySaveWarning(null);
     scrollToTopInstant();
     void refreshHistory();
-  }, [refreshHistory]);
+    void refreshCustomExams();
+  }, [refreshCustomExams, refreshHistory]);
 
   const handleReviewHistory = useCallback((entry: HistoryEntry) => {
     saveActiveResult(entry);
@@ -386,6 +481,7 @@ export function App() {
       clearActiveResult();
       setActiveResult(null);
       setHistorySaveWarning(null);
+      setCustomExamSaveWarning(null);
       setStagedExam({
         exam: retryExam,
         overrides: {
@@ -406,9 +502,11 @@ export function App() {
     setActiveResult(null);
     setStagedExam(null);
     setHistorySaveWarning(null);
+    setCustomExamSaveWarning(null);
     void refreshHistory();
+    void refreshCustomExams();
     scrollToTopInstant();
-  }, [refreshHistory]);
+  }, [refreshCustomExams, refreshHistory]);
 
   if (activeAttempt && isolatedAttemptExam) {
     return (
@@ -447,8 +545,14 @@ export function App() {
   return (
     <SetupView
       stagedExam={stagedExam}
-      onStageExam={setStagedExam}
+      onStageExam={handleStageExam}
       onStartExam={startFreshAttempt}
+      customExams={customExams}
+      customExamsLoading={customExamsLoading}
+      customExamSaveWarning={customExamSaveWarning}
+      onImportCustomExam={handleImportCustomExam}
+      onDeleteCustomExam={handleDeleteCustomExam}
+      onSelectFocusExam={handleSelectFocusExam}
       historyEntries={historyEntries}
       historyAvailable={historyAvailable}
       historyLoading={historyLoading}

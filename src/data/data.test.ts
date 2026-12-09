@@ -1,8 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { parseExamJson } from '../domain/parser';
+import { TEST_DU_EXAM } from '../test/fixtures';
 import { EXTRACTION_PROMPT } from './extractionPrompt';
-import { SAMPLE_EXAM } from './sampleExam';
-import { createFocusExamRegistry } from './focusExams';
+import { createFocusExamRegistry, getFocusExams, loadFocusExam } from './focusExams';
 
 describe('EXTRACTION_PROMPT', () => {
   it('documents the canonical schema, ADR-0003 markup, Unicode rule, and answer verification', () => {
@@ -20,42 +19,25 @@ describe('EXTRACTION_PROMPT', () => {
   });
 });
 
-describe('SAMPLE_EXAM', () => {
-  it('is a valid 8-question DU B-Unit Exam covering Bangla, English (passage + underline), and GK', () => {
-    const parsed = parseExamJson(JSON.stringify(SAMPLE_EXAM));
-    expect(parsed.ok).toBe(true);
-    if (!parsed.ok) return;
+describe('Focus Exam Registry', () => {
+  it('exposes enriched metadata for all 7 built-in Focus Exams matching their JSON payloads', async () => {
+    const exams = getFocusExams();
+    expect(exams).toHaveLength(7);
 
-    expect(parsed.exam.questions).toHaveLength(8);
+    for (const meta of exams) {
+      const loaded = await loadFocusExam(meta.slug);
+      expect(loaded.ok).toBe(true);
+      if (!loaded.ok) continue;
 
-    const bySubject = parsed.exam.questions.reduce<Record<string, number>>(
-      (acc, q) => {
-        acc[q.subject] = (acc[q.subject] ?? 0) + 1;
-        return acc;
-      },
-      {},
-    );
-    expect(bySubject['Bangla']).toBe(2);
-    expect(bySubject['English']).toBe(4);
-    expect(bySubject['General Knowledge']).toBe(2);
-
-    // At least one shared reading passage referenced by 2 English questions
-    expect(parsed.exam.passages?.length).toBeGreaterThanOrEqual(1);
-    const sharedPassageQuestions = parsed.exam.questions.filter(
-      (q) => q.passageId === parsed.exam.passages?.[0].id,
-    );
-    expect(sharedPassageQuestions).toHaveLength(2);
-
-    // At least one __underline__ question
-    expect(
-      parsed.exam.questions.some((q) => /__.+?__/.test(q.question)),
-    ).toBe(true);
+      expect(meta.label).toBe(loaded.exam.examTitle);
+      expect(meta.questionCount).toBe(loaded.exam.questions.length);
+      expect(meta.durationMinutes).toBe(loaded.exam.durationMinutes);
+      expect(meta.passageCount).toBe(loaded.exam.passages?.length ?? 0);
+    }
   });
-});
 
-describe('createFocusExamRegistry', () => {
-  it('discovers, labels, sorts by subject group, and lazy-loads validated Focus Exams', async () => {
-    const validRaw = JSON.stringify(SAMPLE_EXAM);
+  it('sorts by subject group, falls back cleanly for unknown slugs, and lazy-loads validated Exams', async () => {
+    const validRaw = JSON.stringify(TEST_DU_EXAM);
     const registry = createFocusExamRegistry({
       './exams/gk-paper-final-2.json': async () => validRaw,
       './exams/english-subject-final.json': async () => validRaw,
@@ -64,6 +46,7 @@ describe('createFocusExamRegistry', () => {
       './exams/bangla-paper-final-1.json': async () => validRaw,
       './exams/gk-paper-final-1.json': async () => validRaw,
       './exams/english-paper-final-2.json': async () => '{ invalid json',
+      './exams/custom-slug-test.json': async () => validRaw,
     });
 
     expect(registry.exams.map((e) => e.slug)).toEqual([
@@ -74,17 +57,32 @@ describe('createFocusExamRegistry', () => {
       'english-subject-final',
       'gk-paper-final-1',
       'gk-paper-final-2',
+      'custom-slug-test',
     ]);
 
     expect(registry.exams[0]).toEqual({
       slug: 'bangla-paper-final-1',
-      label: 'Bangla Paper Final 1',
+      label: 'Focus Bangla Paper Final 01',
       subjectGroup: 'Bangla',
+      subjects: ['Bangla'],
+      questionCount: 60,
+      durationMinutes: 45,
+      passageCount: 0,
     });
     expect(registry.exams[5]).toEqual({
       slug: 'gk-paper-final-1',
-      label: 'GK Paper Final 1',
+      label: 'Focus GK Paper Final 01 (বাংলাদেশ বিষয়াবলি)',
       subjectGroup: 'General Knowledge',
+      subjects: ['General Knowledge'],
+      questionCount: 100,
+      durationMinutes: 80,
+      passageCount: 0,
+    });
+    expect(registry.exams[7]).toEqual({
+      slug: 'custom-slug-test',
+      label: 'Custom Slug Test',
+      subjectGroup: 'Other',
+      subjects: ['Other'],
     });
 
     const loaded = await registry.loadFocusExam('bangla-paper-final-1');

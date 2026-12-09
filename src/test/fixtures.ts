@@ -1,7 +1,7 @@
 import type { Exam } from '../domain/types';
 
-export const SAMPLE_EXAM: Exam = {
-  examTitle: 'DU B-Unit Quick Sample Exam',
+export const TEST_DU_EXAM: Exam = {
+  examTitle: 'DU B-Unit Practice Test Fixture',
   durationMinutes: 10,
   negativeMark: 0.25,
   passages: [

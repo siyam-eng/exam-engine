@@ -8,6 +8,10 @@ A client-side timed MCQ practice environment tailored for Dhaka University B-Uni
 An immutable set of Questions, optional Passages, and default timing and Negative Mark rules loaded for practice.
 _Avoid_: Paper, mock test, quiz, exam JSON
 
+**Custom Exam**:
+An Exam imported by the student and persisted locally alongside the preloaded Focus Exams until explicitly deleted.
+_Avoid_: Uploaded exam, user paper
+
 **Question**:
 A single multiple-choice prompt belonging to one Subject, with two to five Options, one correct Option, and an optional Explanation.
 _Avoid_: Item, MCQ, problem
