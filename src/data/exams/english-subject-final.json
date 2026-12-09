@@ -1,0 +1,777 @@
+{
+  "examTitle": "Focus English Subject Final",
+  "durationMinutes": 45,
+  "negativeMark": 0.25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Reading Passage (Questions 1–5)",
+      "text": "There is modicum of truth in the assertion that \"a working knowledge of ancient history is necessary to the intelligent interpretaion of current events\". But the sage who uttered these words of wisdom might well have added something on the benefits of studying, particularly, the famous battles of history for the lessons they contain for those of us who lead or aspire to leadership. Such a study will reveal certain qualities and attributes which enabled the winners to win and certain deficiencies which caused the losers to lose. And the student will see that the same patterns recurs consistently, again and again, throughout the centuries."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "A person who aspires to lead could learn from the history of battles",
+      "options": [
+        "what led the previous leaders win a battle",
+        "what made them lose a battle",
+        "the qualities and deficiencies of commanders of these battles",
+        "the strategies that they have evolved in course of these battles"
+      ],
+      "correctIndex": 2,
+      "explanation": "c) the qualities and deficiencies of commanders\n➤ Passage-এ বলা হয়েছে qualities enabled winners & deficiencies caused losers to lose।"
+    },
+    {
+      "id": 2,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "In this context, \"intelligent interpretation of current event\" means",
+      "options": [
+        "rational explanation of events",
+        "appropriate understanding of events",
+        "intellectual outlook on events",
+        "skilful interpretation of events"
+      ],
+      "correctIndex": 1,
+      "explanation": "b) appropriate understanding of events\n➤ Intelligent interpretation মানে যথাযথ/উপযুক্ত বোঝাপড়া।"
+    },
+    {
+      "id": 3,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "The expression \"more than a modicum of truth\" means",
+      "options": [
+        "some truth",
+        "much truth",
+        "more than a small amount of truth",
+        "nothing but truth"
+      ],
+      "correctIndex": 2,
+      "explanation": "c) more than a small amount of truth\n➤ “More than a modicum” মানে ছোট পরিমাণের চেয়েও বেশি।"
+    },
+    {
+      "id": 4,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "According to the writer, a study of famous battles of history would",
+      "options": [
+        "be beneficial to wise men",
+        "provide food to modern leaders for reflection",
+        "be more useful than a general knowledge of ancient history",
+        "help us understand the art of modern warfare"
+      ],
+      "correctIndex": 1,
+      "explanation": "b) provide food to modern leaders for reflection\n➤ Passage-এ বলা হয়েছে leaders can learn lessons from battles।"
+    },
+    {
+      "id": 5,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "A knowledge of history is necessary to interpret current problems because",
+      "options": [
+        "they have roots in the past",
+        "they can be contrasted with the past events",
+        "they may be repetitions of past events",
+        "only then they can be put in a proper context view"
+      ],
+      "correctIndex": 2,
+      "explanation": "c) they may be repetitions of past events\n➤ “same patterns recur consistently” – ইতিহাস পুনরাবৃত্ত হয়।"
+    },
+    {
+      "id": 6,
+      "subject": "English",
+      "question": "In “She Walks in Beauty” Byron actually-",
+      "options": [
+        "expressed his love to the woman.",
+        "celebrated the woman’s beauty.",
+        "brought the exceptional beauty in front.",
+        "denied the artificial beauty of the woman."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 7,
+      "subject": "English",
+      "question": "The antonym of ‘Serene’ is ______",
+      "options": [
+        "calm",
+        "peace",
+        "chaotic",
+        "tranquil"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 8,
+      "subject": "English",
+      "question": "What is meant by the phrase “Sundays too”?",
+      "options": [
+        "ceaseless work",
+        "one day long work",
+        "Devoted to duty",
+        "the only man to work."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 9,
+      "subject": "English",
+      "question": "Who is the poet of “How Do I Love Thee?”",
+      "options": [
+        "William Wordsworth",
+        "Elizabeth Barrett Browning",
+        "Robert Frost",
+        "John Keats"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 10,
+      "subject": "English",
+      "question": "The poem ‘Alone’ is about-",
+      "options": [
+        "Individualism",
+        "Togetherness",
+        "Nostalgic",
+        "Depression of life"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 11,
+      "subject": "English",
+      "question": "In the story “A Mother in Mannville,” where is the orphanage located?",
+      "options": [
+        "In a coastal town",
+        "In the city",
+        "In the mountains",
+        "In the suburbs"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 12,
+      "subject": "English",
+      "question": "The word ‘startled’ means-",
+      "options": [
+        "normal",
+        "surprised",
+        "dignified",
+        "suitable"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 13,
+      "subject": "English",
+      "question": "What is the Synonym of ‘dissolution’?",
+      "options": [
+        "divorce",
+        "Loft",
+        "Negotiated",
+        "unification"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 14,
+      "subject": "English",
+      "question": "The word “transient” refers to something that is-",
+      "options": [
+        "Permanent",
+        "Short-lived",
+        "Powerful",
+        "Beautiful"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "subject": "English",
+      "question": "Who wrote ‘The old Man at the Bridge’?",
+      "options": [
+        "W.S. Maugham",
+        "Ernest Hemingway",
+        "J.K. Rowling",
+        "W.H. Auden"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 16,
+      "subject": "English",
+      "question": "What is the antonym of “harrowing”?",
+      "options": [
+        "enjoyable",
+        "Comforting",
+        "Joyful",
+        "Troublesome"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 17,
+      "subject": "English",
+      "question": "Some of your friends do not agree ______ you ______ certain issues.",
+      "options": [
+        "for, with",
+        "with, on",
+        "on, on",
+        "with, to"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 18,
+      "subject": "English",
+      "question": "Choose the correct spelling.",
+      "options": [
+        "Dissemination",
+        "Dissomination",
+        "Disseminetion",
+        "Disscmination"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 19,
+      "subject": "English",
+      "question": "What is the suitable antonym for the word “Adolescence”?",
+      "options": [
+        "Eradicate",
+        "Adulthood",
+        "Efface",
+        "Tangible"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 20,
+      "subject": "English",
+      "question": "“Embezzlement” means ______.",
+      "options": [
+        "disrespect",
+        "rudeness",
+        "Misappropriation",
+        "impertinence"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 21,
+      "subject": "English",
+      "question": "The word ‘Wholesome’ is ______",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Verb"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wholesome হলো adjective যার অর্থ স্বাস্থ্যকর।"
+    },
+    {
+      "id": 22,
+      "subject": "English",
+      "question": "A colleague of ______ has lent us ______ holiday cottage for a week.",
+      "options": [
+        "him/her",
+        "mine/his",
+        "theirs/its",
+        "your/them"
+      ],
+      "correctIndex": 1,
+      "explanation": "A colleague of থাকায় এর পর possessive pronoun ‘mine’ ব্যবহার হবে। যেহেতু একজন colleague তাই singular form হিসেবে দ্বিতীয় ক্ষেত্রে his ব্যবহার হবে। সুতরাং mine/his।"
+    },
+    {
+      "id": 23,
+      "subject": "English",
+      "question": "Which is in singular number?",
+      "options": [
+        "Hypothesis",
+        "Media",
+        "Agenda",
+        "Syllabi"
+      ],
+      "correctIndex": 0,
+      "explanation": "‘Hypothesis’ Singular number। এর অর্থ প্রস্তাব বা অনুমান। এর plural হলো hypostases। Media-এর singular medium, Agenda ও Syllabi-এর singular যথাক্রমে agendum ও syllabus।"
+    },
+    {
+      "id": 24,
+      "subject": "English",
+      "question": "Questions will be answered by a ______ of experts.",
+      "options": [
+        "panel",
+        "staff",
+        "bunch",
+        "band"
+      ],
+      "correctIndex": 0,
+      "explanation": "বিশেষজ্ঞদের (expert) দল বোঝাতে panel ব্যবহৃত হয়। Staff— কোনো প্রতিষ্ঠানের কর্মচারীবৃন্দ, ঊর্ধ্বতন সামরিক কর্মকর্তাদের গোষ্ঠী, bunch — গুচ্ছ, band — দল।"
+    },
+    {
+      "id": 25,
+      "subject": "English",
+      "question": "The roads of Rajshahi are wider ______",
+      "options": [
+        "than those of Dhaka",
+        "than Dhaka",
+        "than that of Dhaka",
+        "than Dhaka's roads"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাক্যটি comparative হওয়ায় এবং রাজশাহীর সাথে ঢাকার রাস্তার তুলনা করা হচ্ছে বিধায় than those of Dhaka বসবে। Than that of Dhaka হবে না কারণ পূর্বে plural noun roads ব্যবহৃত হয়েছে।"
+    },
+    {
+      "id": 26,
+      "subject": "English",
+      "question": "In accordance ______ his advice I should visit my sister’s house.",
+      "options": [
+        "with",
+        "for",
+        "of",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত বাক্যটির অর্থ — ‘তার উপদেশ অনুযায়ী আমার বোনের বাসায় যাওয়া উচিত।’ এখানে ‘অনুযায়ী অর্থ প্রকাশ করতে In accordance-এর সাথে Appropriate preposition হিসেবে with বসে।"
+    },
+    {
+      "id": 27,
+      "subject": "English",
+      "question": "Mamtaz was married ______ Shahjahan.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Be married to somebody অর্থ কারো সাথে বিবাহ বন্ধনে আবদ্ধ। অন্যদিকে marry something with something অর্থ যুক্ত করা। সুতরাং শূন্যস্থানে to বসবে।"
+    },
+    {
+      "id": 28,
+      "subject": "English",
+      "question": "Every driver must be held ______ his own actions.",
+      "options": [
+        "responsible to",
+        "blamed for",
+        "laiable to",
+        "responsible for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Be held responsible for something অর্থ কোনো কিছুর জন্য কাউকে দোষী সাব্যস্ত করা। Responsible for যোগে বাক্যটির বাংলা : প্রতিটি ড্রাইভারকে তার নিজ কর্মকাণ্ডের জন্য দায়ী করতে হবে।"
+    },
+    {
+      "id": 29,
+      "subject": "English",
+      "question": "You should not be so impatient ______ her.",
+      "options": [
+        "on",
+        "to",
+        "with",
+        "over"
+      ],
+      "correctIndex": 2,
+      "explanation": "Impatient at something কিন্তু impatient with somebody বসে। সুতরাং শূন্যস্থানের পর somebody থাকায় with হবে যথাযথ preposition।"
+    },
+    {
+      "id": 30,
+      "subject": "English",
+      "question": "He came to Bangladesh ______ November, 1993",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "since"
+      ],
+      "correctIndex": 0,
+      "explanation": "তারিখের পূর্বে on বসে। সময়ের পূর্বে at আর নির্দিষ্ট/সময় বা point of time-এর পূর্বে in বসে। আর মাসের বা বছরের পূর্বে in বসে। যেহেতু november মাসের নাম সুতরাং শূন্যস্থানে in বসবে।"
+    },
+    {
+      "id": 31,
+      "subject": "English",
+      "question": "The man ______ down silently and ______ his food.",
+      "options": [
+        "sits, took",
+        "sat, take",
+        "sat, took",
+        "sat, had taken"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যের sequence ঠিক রাখতে ‘and’ এর উভয় পাশের clause একই tense-এ লিখতে হবে। অন্য অপশনগুলো ভিন্ন ভিন্ন tense-এ হওয়ায় সেগুলো সঠিক নয়।"
+    },
+    {
+      "id": 32,
+      "subject": "English",
+      "question": "After he (finish) secondary school, he started to study graphic design.",
+      "options": [
+        "had finished",
+        "finished",
+        "would finish",
+        "would have finished"
+      ],
+      "correctIndex": 0,
+      "explanation": "After যুক্ত clause টি Past perfect tense হয়, যদি পরের clause টি Past indefinite tense এ থাকে। অতএব, সঠিক উত্তর (ক) had finished।"
+    },
+    {
+      "id": 33,
+      "subject": "English",
+      "question": "I opened the door as soon as I ______ the bell.",
+      "options": [
+        "have heard",
+        "was hearing",
+        "heard",
+        "am heard"
+      ],
+      "correctIndex": 2,
+      "explanation": "As soon as দ্বারা দুটি clause যুক্ত থাকলে একটি clause past indefinite tense এ হলে অপর clause টিও past indefinite tense এ হবে। সুতরাং past indefinite tense-এর structure অনুযায়ী শূন্যস্থানে verb-এর past form heard বসবে।"
+    },
+    {
+      "id": 34,
+      "subject": "English",
+      "question": "It is time he ______ his bad habits.",
+      "options": [
+        "changes",
+        "changed",
+        "changing",
+        "change"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাক্য গঠনের নিয়ম অনুসারে It is time + subject + verb₂ হয়।"
+    },
+    {
+      "id": 35,
+      "subject": "English",
+      "question": "We must get the house ______ before mother comes.",
+      "options": [
+        "clean",
+        "cleaned",
+        "to be cleaned",
+        "cleaning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Get something + ver -এর p.p হলো সঠিক sequence। সুতরাং শূন্যস্থানে cleaned হবে। Cleaned যোগে প্রদত্ত বাক্যের অর্থ : তমা না আসার আগেই আমাদের বাড়িটি পরিষ্কার করে নিতে হবে।"
+    },
+    {
+      "id": 36,
+      "subject": "English",
+      "question": "Two-thirds of the children ______ present in the function.",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "have"
+      ],
+      "correctIndex": 2,
+      "explanation": "Two-thirds of-এর পর plural countable noun থাকলে verb টি plural হবে। আর শূন্যস্থানের পর adjective থাকার শূন্যস্থানে be verb ‘were’ বসবে।"
+    },
+    {
+      "id": 37,
+      "subject": "English",
+      "question": "______ either of you a doctor? or, ______ you both engineers?",
+      "options": [
+        "Are/aren’t",
+        "Is/is",
+        "Are/are",
+        "Is/are"
+      ],
+      "correctIndex": 3,
+      "explanation": "Either of + sub-এর verb singular হয়। subject-এ both থাকলে verb plural হয়। সুতরাং অপশন (d) Is/are সঠিক উত্তর।"
+    },
+    {
+      "id": 38,
+      "subject": "English",
+      "question": "A good businessperson would rather that he or she closely ______ the market behaviour before making any investment.",
+      "options": [
+        "observe",
+        "observed",
+        "to observe",
+        "observing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Would rather that + sub + V₁।"
+    },
+    {
+      "id": 39,
+      "subject": "English",
+      "question": "Change into active form : ‘I was surprised to see that he had been beaten black and blue’.—",
+      "options": [
+        "I was surprised to see he had been beaten black and blue.",
+        "It surprised me to see that he had been beaten black and blue.",
+        "It was surprising that he had been beaten black and blue.",
+        "That he had been beaten black and blue was surprising."
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রদত্ত বাক্যটির independent clause টি হলো I was surprised to see যার active voice করতে হবে আর বাকি অংশ অপরিবর্তিত থাকবে। Object বিহীন Independent clause টির active structure হবে : সুবিধামত Sub + verb-এর past form + sub-কে obj + to + verb। সুতরাং বাক্যটির সঠিক active voice : It surprised me to see that he had been beaten black and blue।"
+    },
+    {
+      "id": 40,
+      "subject": "English",
+      "question": "Change the voice of the following sentence, ‘Whom does he look for?’",
+      "options": [
+        "He is looked after for whom?",
+        "Who is looked after for him?",
+        "Who is looked for by him?",
+        "He is looked after by whom?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Whom যুক্ত প্রদত্ত বাক্যটির passive voice-এর structure হলো : Who + is + verb-এর p.p + for + by + sub-কে obj + question mark। সুতরাং প্রদত্ত বাক্যটির passive voice : Who is looked for by him?"
+    },
+    {
+      "id": 41,
+      "subject": "English",
+      "question": "Choose the correct indirect form of the following sentence: He said to me, ‘I don’t believe you’.",
+      "options": [
+        "He said that he didn’t believe you.",
+        "He said he hadn’t believe me.",
+        "He told me that he didn’t believe me.",
+        "He told me he wouldn’t believe me."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 42,
+      "subject": "English",
+      "question": "I said to him, ‘Is he a doctor?’ Turn the sentence into indirect speech.",
+      "options": [
+        "I said to him that he was a doctor.",
+        "I said to him whether he is a doctor.",
+        "I asked him whether he is a doctor.",
+        "I asked him whether he was a doctor."
+      ],
+      "correctIndex": 3,
+      "explanation": "Reported speech টি wh question বিহীন interrogative হলে Reporting verb asked এ রূপান্তরিত হবে। If বা whether বসবে এবং Reporting verb টি past tense এ হলে reported speech-এর verb পরিবর্তন হবে। সুতরাং সঠিক উত্তর : I asked him whether he was a doctor।"
+    },
+    {
+      "id": 43,
+      "subject": "English",
+      "question": "You’d rather I kept quiet about it, ______?",
+      "options": [
+        "did you",
+        "had you",
+        "do you",
+        "wouldn’t you"
+      ],
+      "correctIndex": 3,
+      "explanation": "Affirmative statement- এর ক্ষেত্রে tag question টি হবে negative auxiliary verb-এর সংক্ষিপ্ত form + subject (সর্বদা pronoun form) + ? You would better talk- এর ক্ষেত্রে tag question টি হবে wouldn’t you?"
+    },
+    {
+      "id": 44,
+      "subject": "English",
+      "question": "The beggar __in front of gate__ looked very hungry. Functionally, the underlined phrase is a/an:",
+      "options": [
+        "adverbial phrase",
+        "adjective phrase",
+        "noun phrase",
+        "prepositional phrase"
+      ],
+      "correctIndex": 1,
+      "explanation": "যে শব্দগুচ্ছ noun-এর পূর্বে বা পরে বসে উক্ত noun-কে modify করে তাকে adjective phrase বলে। প্রদত্ত বাক্যে in front of the gate শব্দগুচ্ছ noun the beggar-কে modify করায় তা adjective phrase-এর ব্যবহার।"
+    },
+    {
+      "id": 45,
+      "subject": "English",
+      "question": "In the sentence ‘They were asked to wait __till the signal was given__’ the underlined part constitute—",
+      "options": [
+        "an adjective clause.",
+        "a noun clause.",
+        "a pronoun clause.",
+        "an adverb clause."
+      ],
+      "correctIndex": 3,
+      "explanation": "Before, Wherever, while, till, until দ্বারা adverbial clause of time শুরু হয় এবং till দ্বারা শুরু হওয়া clause টি verb wait-কে modify করছে। সুতরাং clause টি an adverb clause."
+    },
+    {
+      "id": 46,
+      "subject": "English",
+      "question": "Antonym of ALLY is –",
+      "options": [
+        "Friend",
+        "Child",
+        "Congested",
+        "Enemy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ally -এর অর্থ মিত্র। Friedn অর্থ বন্ধু, Child অর্থ শিশু, Congested অর্থ ঘনবসতিপূর্ণ এবং Enemy অর্থ শত্রু। সুতরাং Ally-এর বিপরীত Enemy।"
+    },
+    {
+      "id": 47,
+      "subject": "English",
+      "question": "‘Out and out’ means –.",
+      "options": [
+        "Not at all",
+        "Brave",
+        "Thoroughly",
+        "Whole heatedly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Out and out – সম্পূর্ণরূপে। Not at all – আদৌ নয়, Brave – সাহসী। Thoroughly – তন্নতন্ন করে, আদি থেকে অন্ত পর্যন্ত এবং Whole heatedly – সম্পূর্ণ গরম।"
+    },
+    {
+      "id": 48,
+      "subject": "English",
+      "question": "‘Doing something at the drop of a hat’ – What does the idiom mean?",
+      "options": [
+        "Doing something slowly",
+        "Doing something instantaneously",
+        "Doing something irrationally",
+        "Doing something later"
+      ],
+      "correctIndex": 1,
+      "explanation": "‘Doing something at the drop of a hat’ একটি phrase যার অর্থ তাৎক্ষণিক কিছু করে ফেলা। সঠিক উত্তর অপশন (খ) তে আছে।"
+    },
+    {
+      "id": 49,
+      "subject": "English",
+      "question": "Which of the following words is correctly spelled word?",
+      "options": [
+        "Parlament",
+        "Pairlament",
+        "Parliament",
+        "Parlaiment"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 50,
+      "subject": "English",
+      "question": "The phrasal verb ‘break into’ means –",
+      "options": [
+        "stop suddenly",
+        "move very fast",
+        "enter by force",
+        "attack violently"
+      ],
+      "correctIndex": 2,
+      "explanation": "‘Break into’ phrasal verb টির বাংলা অর্থ ভেঙে প্রবেশ করা অর্থাৎ enter by force।"
+    },
+    {
+      "id": 51,
+      "subject": "English",
+      "question": "Children must be ______ with love and care.",
+      "options": [
+        "brought up",
+        "brought about",
+        "brought for",
+        "brought as"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bring up with something অর্থ কোনো কিছু দিয়ে লালন পালন করা। Up যোগে বাক্যটির বাংলা : চেলেমেয়েরা অবশ্যই ভালোবাসা এবং আদর দিয়ে লালিত পালিত হওয়া উচিত।"
+    },
+    {
+      "id": 52,
+      "subject": "English",
+      "question": "Find the correct pair similar to — ‘Government : Tax’.",
+      "options": [
+        "Student : Fees",
+        "Company : Profit",
+        "Police : Law",
+        "Orange : Price"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 53,
+      "subject": "English",
+      "question": "A statement that can have a double meaning is ______.",
+      "options": [
+        "Epigraph",
+        "Verbose",
+        "Ambivalent",
+        "Ambiguous"
+      ],
+      "correctIndex": 3,
+      "explanation": "যে শব্দের একাধিক অর্থ থাকে তাকে ambiguous (দ্ব্যর্থক, অনির্ধারিত) বলে। অন্যদিকে epigraph হলো কোনো building, statue অথবা coin-এ খোদাই করা কোনো লিপি বা উক্তি, verbose অর্থ শব্দবহুল, বাগাড়ম্বরপূর্ণ এবং ambivalent অর্থ পরস্পর বিরোধী, প্রতিকূল।"
+    },
+    {
+      "id": 54,
+      "subject": "English",
+      "question": "Choose the word which means ‘the killing of one’s wife’.",
+      "options": [
+        "uxoricide",
+        "Parricide",
+        "herbicide",
+        "homicide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uxoricide হলো- স্ত্রী-হত্যা। parricide হলো- পিতা-মাতা অথবা তাদের একজনকে কিংবা কোনো আত্মীয়কে হত্যা, herbicide হলো- আগাছানাশক, homicide অর্থ- নরহত্যা।"
+    },
+    {
+      "id": 55,
+      "subject": "English",
+      "question": "We were delayed ______ a traffic jam. (যানজটের কারণে আমাদের দেরি হলো)",
+      "options": [
+        "because",
+        "because there was",
+        "because of the",
+        "because it is"
+      ],
+      "correctIndex": 1,
+      "explanation": "Principal clause (We were delayed/it was difficult) দুটি past tense এ আছে তাই sub-ordinate clause দুটিও past tense এ হবে। তাই because there was/because it was raining হবে।"
+    },
+    {
+      "id": 56,
+      "subject": "English",
+      "question": "Her fever is ______ to ignore.",
+      "options": [
+        "too much high",
+        "so high",
+        "too high",
+        "high too much"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 57,
+      "subject": "English",
+      "question": "Select the sentence with appropriate form:",
+      "options": [
+        "If Selina had the money, she would buy a fast car.",
+        "If I know the answer, I would tell you.",
+        "If I was you, I would put your jacket on.",
+        "It would be nice if the weather is better."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 58,
+      "subject": "English",
+      "question": "I find it very __unlikely__. Which part of speech is the underlined word?",
+      "options": [
+        "adjective",
+        "adverb",
+        "noun",
+        "Pronoun"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 59,
+      "subject": "English",
+      "question": "Which is the correct sentence?",
+      "options": [
+        "He spoke me to wait.",
+        "He wishes for me to wait.",
+        "The boat was drowned.",
+        "Two-thirds of it is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "a) spoke এর স্থলে asked হবে। কাউকে কোনো কিছু করতে বলা অর্থে ask ব্যবহৃত হয়। b) for বাদ। কারণ, wish + object + infinitive (wish somebody to do) c) was drowned এর স্থলে sank হবে।"
+    },
+    {
+      "id": 60,
+      "subject": "English",
+      "question": "Find out the correct sentence.",
+      "options": [
+        "Knowing little algebra, it was difficult to solve the problem.",
+        "Knowing little algebra, the problem was difficult to solve.",
+        "Knowing little algebra, I found it difficult to solve the problem.",
+        "Knowing little algebra, solving the problem was difficult."
+      ],
+      "correctIndex": 2
+    }
+  ]
+}

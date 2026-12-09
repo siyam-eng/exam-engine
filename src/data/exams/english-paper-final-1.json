@@ -1,0 +1,799 @@
+{
+  "examTitle": "Focus English Paper Final 01",
+  "durationMinutes": 45,
+  "negativeMark": 0.25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Reading Passage (Questions 1–5)",
+      "text": "Marie was born in 1867 in Warsaw, Poland. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women. Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university.\nA short time after she and her husband discovered radium, Pierre was killed by a horse-drawn wagon. Marie was stunned by this horrible misfortune and endured heartbreaking anguish. Curie's feeling of desolation finally began to fade when she was asked to succeed her husband as a physics professor at the Sorbonne. Although Marie Curie eventually suffered a fatal illness from her long exposure to radium, she never became disillusioned about her work."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "According to the context of the passage, Marie's 'exuberance for learning' was tested when —",
+      "options": [
+        "she entered the world-famous Sorbonne University",
+        "she faced gender discrimination regarding higher education in her homeland",
+        "she had to raise her two daughters all by herself",
+        "she suffered from a fatal illness caused by radium"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্যাসেজে বলা আছে তাঁর শেখার তীব্র আগ্রহ ছিল, কিন্তু তিনি 'disgruntled' (ক্ষুব্ধ) হন যখন দেখেন ওয়ারশ ইউনিভার্সিটি নারীদের জন্য বন্ধ। অর্থাৎ তাঁর এই শেখার আগ্রহটা বাধার মুখে পড়েছিল এই বৈষম্যের কারণে।"
+    },
+    {
+      "id": 2,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "In the given context, Marie Curie's decision to leave Poland 'defiantly' suggests that she —",
+      "options": [
+        "refused to let unjust institutional rules compromise her education",
+        "hated the social structure of Warsaw",
+        "was desperate to work with the great scientists of France",
+        "preferred French culture over Polish academic tradition"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Defiantly' (অবাধ্যভাবে) দেশ ছাড়ার মানে এই নয় যে তিনি দেশ বা সমাজকে ঘৃণা করতেন (Option b)। এর অর্থ হলো নারীদের জন্য বিশ্ববিদ্যালয়ের নিয়মটি অন্যায় ছিল এবং তিনি সেই নিয়মের কাছে মাথা নত করেননি।"
+    },
+    {
+      "id": 3,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "Why did the author use the word 'disgruntled' to describe Marie's reaction to the university's closure to women?",
+      "options": [
+        "To show that she was prone to losing her temper easily",
+        "To emphasize her resentment towards an unfair educational barrier",
+        "To indicate that she lost all hope of becoming a scientist",
+        "To describe her fear of not being able to support her father"
+      ],
+      "correctIndex": 1,
+      "explanation": "একজন মেধাবী শিক্ষার্থী যখন জানতে পারেন যে শুধু নারী হওয়ার কারণে তিনি ইউনিভার্সিটিতে পড়তে পারবেন না, তখন তাঁর মনের ক্ষোভ ও অসন্তোষ বোঝাতে 'disgruntled' ব্যবহার করা হয়েছে। এটি একটি অন্যায্য প্রাতিষ্ঠানিক বাধার বিরুদ্ধে তাঁর মানসিক প্রতিক্রিয়া।"
+    },
+    {
+      "id": 4,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "The passage implies that Marie's 'feeling of desolation' faded primarily because —",
+      "options": [
+        "she was finally able to recover from her fatal illness",
+        "her two daughters grew up to support her in the laboratory",
+        "she received the prestigious Nobel Prize in chemistry",
+        "she found a new purpose by taking over her late husband's academic role"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্যাসেজে বলা আছে স্বামীর মৃত্যুর পর তাঁর চরম একাকীত্ব ও দুঃখ (desolation) দূর হতে শুরু করে যখন তাঁকে সরবোনে তাঁর স্বামীর স্থলাভিষিক্ত (succeed her husband) হতে বলা হয়। অর্থাৎ কাজে ফেরার মাধ্যমেই তিনি শোক কাটিয়ে ওঠেন।"
+    },
+    {
+      "id": 5,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "From the last sentence, \"...she never became disillusioned about her work,\" what does the context reveal about her character?",
+      "options": [
+        "She was unaware of the fatal dangers of radioactive elements.",
+        "She regretted spending so many years in the physics laboratory.",
+        "She valued scientific discovery above her own personal well-being.",
+        "She was driven purely by the desire to achieve global fame."
+      ],
+      "correctIndex": 2,
+      "explanation": "শেষ লাইনে বলা হয়েছে, পরিণাম যাই হোক না কেন (Regardless of the consequences), তিনি নিজেকে বিজ্ঞানের কাছে সঁপে দিয়েছিলেন। তিনি জানতেন এই কাজ তাঁর মৃত্যুর কারণ হচ্ছে, তবুও তিনি মোহভঙ্গ বা অনুতপ্ত হননি। এটি প্রমাণ করে তিনি নিজের জীবনের চেয়ে বিজ্ঞানকে বড় করে দেখেছিলেন।"
+    },
+    {
+      "id": 6,
+      "subject": "English",
+      "question": "Choose the correct passive form of: \"Let him buy me a shirt.\"",
+      "options": [
+        "Let a shirt be bought by him for me.",
+        "Let me be bought a shirt by him.",
+        "Let a shirt be bought for me by him.",
+        "Let a shirt bought for me by him."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Let' যুক্ত Imperative sentence-এর passive করার নিয়ম \"Let + object + be + verb3 + for/to + person\"।"
+    },
+    {
+      "id": 7,
+      "subject": "English",
+      "question": "Which one is the correct passive voice of: \"We must endure what we cannot cure.\"?",
+      "options": [
+        "What cannot be cured must be endured.",
+        "What must be endured cannot be cured.",
+        "What cannot cure must endure.",
+        "What cannot be cured must endure by us."
+      ],
+      "correctIndex": 0,
+      "explanation": "এখানে 'What we cannot cure' হলো object clause, তাই এটি passive-এ subject হয়ে যাবে এবং main verb 'must endure' passive ফর্মে থাকবে।"
+    },
+    {
+      "id": 8,
+      "subject": "English",
+      "question": "Choose the correct indirect speech: She said, \"If I were a bird, I would fly.\"",
+      "options": [
+        "She said that if she had been a bird, she would fly.",
+        "She said that if she were a bird, she would have flown.",
+        "She said that if she had been a bird, she would have flown.",
+        "She said that if she were a bird, she would fly."
+      ],
+      "correctIndex": 3,
+      "explanation": "Unfulfilled wish বা অবাস্তব কল্পনা প্রকাশক বাক্য (If I were...) Indirect speech-এ পরিবর্তন হয় না।"
+    },
+    {
+      "id": 9,
+      "subject": "English",
+      "question": "Choose the correct indirect speech: He said, \"Let me have some coffee.\"",
+      "options": [
+        "He wished that he should have some coffee.",
+        "He proposed that he should have some coffee.",
+        "He wished that he might have some coffee.",
+        "He told that he might have some coffee."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Let' দ্বারা ইচ্ছা বা আকাঙ্ক্ষা প্রকাশ করলে 'wished' এবং 'might' ব্যবহার করা হয়।"
+    },
+    {
+      "id": 10,
+      "subject": "English",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Had I known you were in trouble, I would help you.",
+        "Had I known you were in trouble, I would have helped you.",
+        "If I knew you were in trouble, I would have helped you.",
+        "Had I known you were in trouble, I had helped you."
+      ],
+      "correctIndex": 1,
+      "explanation": "Third Conditional-এর নিয়মে 'Had + sub + p.p' থাকলে পরের অংশে 'would have + v3' বসে।"
+    },
+    {
+      "id": 11,
+      "subject": "English",
+      "question": "Complete the sentence: \"Should it rain, the match ______.\"",
+      "options": [
+        "will be postponed",
+        "would be postponed",
+        "would have been postponed",
+        "will postpone"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Should it rain' হলো 'If it rains' (First Conditional), তাই main clause এ 'will/shall' বসে।"
+    },
+    {
+      "id": 12,
+      "subject": "English",
+      "question": "Choose the correct sentence regarding the use of 'need':",
+      "options": [
+        "He needs not go there.",
+        "He need not to go there.",
+        "He need not go there.",
+        "He does not need go there."
+      ],
+      "correctIndex": 2,
+      "explanation": "Modal verb হিসেবে 'need not' ব্যবহৃত হলে এরপর verb-এর base form বসে এবং 's/es' যোগ হয় না।"
+    },
+    {
+      "id": 13,
+      "subject": "English",
+      "question": "I would rather you ______ home now.",
+      "options": [
+        "go",
+        "went",
+        "should go",
+        "had gone"
+      ],
+      "correctIndex": 1,
+      "explanation": "'I would rather' এর পর যদি সাবজেক্ট থাকে, তবে verb-এর Past Simple (went) বসে।"
+    },
+    {
+      "id": 14,
+      "subject": "English",
+      "question": "In which of the following sentences is 'right' used as a noun?",
+      "options": [
+        "This is the right way to do it.",
+        "You must right the wrongs.",
+        "It is a man's right to speak.",
+        "He did the work quite right."
+      ],
+      "correctIndex": 2,
+      "explanation": "এখানে 'right' বলতে অধিকার (entitlement) বোঝানো হয়েছে এবং এটি Possessive এর পরে বসেছে, ফলে এটি এখানে noun."
+    },
+    {
+      "id": 15,
+      "subject": "English",
+      "question": "In the sentence \"There is no but in this matter,\" the word 'but' is used as a/an —",
+      "options": [
+        "Conjunction",
+        "Preposition",
+        "Noun",
+        "Adverb"
+      ],
+      "correctIndex": 2,
+      "explanation": "'but' এর আগে 'no' (determiner) থাকায় এটি এখানে Noun হিসেবে ব্যবহৃত হয়েছে।"
+    },
+    {
+      "id": 16,
+      "subject": "English",
+      "question": "Complete the sentence: \"One of the boys who ______ selection ______ playing well.\"",
+      "options": [
+        "has faced, is",
+        "have faced, are",
+        "have faced, is",
+        "has faced, are"
+      ],
+      "correctIndex": 2,
+      "explanation": "'who' এর আগের antecedent (boys) plural, তাই 'have faced' হবে। বাক্যের main subject 'One' singular, তাই verb 'is' হবে।"
+    },
+    {
+      "id": 17,
+      "subject": "English",
+      "question": "It is crucial that he ______ the rules of the institution.",
+      "options": [
+        "follows",
+        "follow",
+        "followed",
+        "is following"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Crucial', 'Important', 'Essential' জাতীয় শব্দের পর (that) ক্লজে Subjunctive Mood (verb-এর base form) বসে।"
+    },
+    {
+      "id": 18,
+      "subject": "English",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "More than one person was involved in the crime.",
+        "More than one person were involved in the crime.",
+        "More than two persons was involved in the crime.",
+        "More than one persons were involved in the crime."
+      ],
+      "correctIndex": 0,
+      "explanation": "'More than one' এর পর noun এবং verb উভয়ই singular হয়।"
+    },
+    {
+      "id": 19,
+      "subject": "English",
+      "question": "Choose the correct sentence regarding the use of 'since':",
+      "options": [
+        "Many years passed since I met you last.",
+        "Many years have passed since I had met you last.",
+        "Many years have passed since I met you last.",
+        "Many years has passed since I met you last."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Since' এর আগের অংশ Present Perfect এবং পরের অংশ Simple Past tense হয়।"
+    },
+    {
+      "id": 20,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Of the two proposals, this is the best.",
+        "Of the two proposals, this is the better.",
+        "Of the two proposals, this is more better.",
+        "Of the two proposals, this is the most better."
+      ],
+      "correctIndex": 1,
+      "explanation": "দুইয়ের মধ্যে তুলনা করলে Comparative degree (better) বসে। এবং of the two থাকলে তার পূর্বে the বসে।"
+    },
+    {
+      "id": 21,
+      "subject": "English",
+      "question": "Fill in the blanks: \"______ Himalayas are in Asia, but ______ Mount Everest is its highest peak.\"",
+      "options": [
+        "The, the",
+        "The, no article",
+        "No article, the",
+        "A, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "পর্বতমালা (Himalayas) এর আগে 'The' বসে, কিন্তু একক পর্বত বা শৃঙ্গের (Mount Everest) আগে কোনো article বসে না।"
+    },
+    {
+      "id": 22,
+      "subject": "English",
+      "question": "Identify the correct pair: \"She rarely watches television, and ______ ______ her roommate.\"",
+      "options": [
+        "so does",
+        "neither does",
+        "nor is",
+        "neither watches"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negative বাক্যের ক্ষেত্রে 'neither' বা 'nor' ব্যবহৃত হয়। তবে এখানে পুরো বাক্যটি positive অর্থে ('and' দ্বারা যুক্ত) থাকায় 'so does' ব্যবহৃত হবে।"
+    },
+    {
+      "id": 23,
+      "subject": "English",
+      "question": "Complete the sentence: \"I will have my assistant ______ the letter and get it ______ today.\"",
+      "options": [
+        "write, posted",
+        "to write, post",
+        "writing, posting",
+        "write, post"
+      ],
+      "correctIndex": 0,
+      "explanation": "Causative Verb এর নিয়ম অনুযায়ী, 'Have + person + verb (base form)' এবং 'Have + thing + verb (3)'।"
+    },
+    {
+      "id": 24,
+      "subject": "English",
+      "question": "Choose the correct option: \"The killer was ______ for his crime, while the wet clothes were ______ on the line.\"",
+      "options": [
+        "hung, hung",
+        "hanged, hanged",
+        "hanged, hung",
+        "hung, hanged"
+      ],
+      "correctIndex": 2,
+      "explanation": "মানুষকে ফাঁসি দেওয়া অর্থে 'hanged' এবং কাপড় টাঙানো বা ঝুলানো অর্থে 'hung' ব্যবহৃত হয়।"
+    },
+    {
+      "id": 25,
+      "subject": "English",
+      "question": "Complete the sentence: \"We started our journey after the rain ______; consequently, the roads ______ muddy.\"",
+      "options": [
+        "stopped, were",
+        "had stopped, were",
+        "had stopped, had been",
+        "stopped, had been"
+      ],
+      "correctIndex": 1,
+      "explanation": "'After' এর আগের অংশ Simple Past হলে পরের অংশ Past Perfect (had stopped) হয়। বৃষ্টি হওয়ার ফলে রাস্তা muddy ছিল। অতীতের দুটি ঘটনার ক্ষেত্রে পরেরটা বা ফলাফল অংশটি past indefinite tense এ হয়।"
+    },
+    {
+      "id": 26,
+      "subject": "English",
+      "question": "Choose the Correct Sentence",
+      "options": [
+        "Hardly I had stepped out of the house than it started pouring.",
+        "Only when the results were published, did he realize his mistake.",
+        "Under no circumstances the candidates will be allowed to use calculators.",
+        "Seldom have such a talented student been seen in this institution."
+      ],
+      "correctIndex": 1,
+      "explanation": "বাক্যের শুরুতে Negative adverb আসলে inversion হয়। আর inversion হয় main clause এ। only + subordinate clause, auxiliary verb + subject + main verb......."
+    },
+    {
+      "id": 27,
+      "subject": "English",
+      "question": "While trying to adjust the focus of the microscope, ______ to see the structure of the plant cells clearly.",
+      "options": [
+        "the slide slipped from the student's hand",
+        "the student failed",
+        "the plant cells were impossible",
+        "it was difficult for the student"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modifying phrase (While trying...) এর পর সাবজেক্ট হিসেবে অবশ্যই সেই ব্যক্তিকে (student) আসতে হবে, যে কাজটি করছিল। এখানে the student try করেছিল।"
+    },
+    {
+      "id": 28,
+      "subject": "English",
+      "question": "Fill in the blanks: \"He usually travels ______ the 10:30 train, but today he came ______ a car.\"",
+      "options": [
+        "in, by",
+        "on, in",
+        "by, on",
+        "with, by"
+      ],
+      "correctIndex": 1,
+      "explanation": "যানের ক্ষেত্রে 'on' + determiner/specific time + train/bus এবং 'in' + determiner/specific time + car/taxi ব্যবহৃত হয়।"
+    },
+    {
+      "id": 29,
+      "subject": "English",
+      "question": "Choose the correct option: \"I have ______ luggage to carry, so I need ______ help from you.\"",
+      "options": [
+        "many, a little",
+        "much, a few",
+        "a lot of, some",
+        "many, much"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Luggage' একটি uncountable noun, তাই 'many' বা 'a few' বসবে না। 'a lot of' এবং 'some' ব্যবহারিক ক্ষেত্রে সঠিক।"
+    },
+    {
+      "id": 30,
+      "subject": "English",
+      "question": "Choose the Correct Sentence",
+      "options": [
+        "It was him whom you met at the conference, and everyone praised his lecture.",
+        "It was he whom you met at the conference, and everyone praised his lecture.",
+        "It was he who you met at the conference, and everyone praised his lecture.",
+        "It was him who you met at the conference, and everyone praised his lecture."
+      ],
+      "correctIndex": 1,
+      "explanation": "'It was' এর পর সর্বদা subject form (he) বসে এবং object হিসেবে ব্যক্তির ক্ষেত্রে 'whom' ব্যবহৃত হয়।"
+    },
+    {
+      "id": 31,
+      "subject": "English",
+      "question": "Fill in the blanks: \"The manager wanted a ______ report, so he assigned the task to a ______ employee.\"",
+      "options": [
+        "twenty-pages, highly-skilled",
+        "twenty-page, highly skilled",
+        "twenty-pages, highly skilled",
+        "twenty-page, highly-skill"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjective হিসেবে ব্যবহৃত হলে compound noun-এর singular form (twenty-page) হয়। 'Highly skilled' এখানে adverb + adjective হিসেবে ব্যবহৃত।"
+    },
+    {
+      "id": 32,
+      "subject": "English",
+      "question": "The patient is feeling ______ worse today after taking the medicine.",
+      "options": [
+        "very",
+        "much",
+        "too",
+        "more"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comparative degree (worse) এর জোর দেওয়া বোঝাতে 'much/far' ব্যবহৃত হয়।"
+    },
+    {
+      "id": 33,
+      "subject": "English",
+      "question": "To apply for the job, you must submit a completed form, your resume, and ______.",
+      "options": [
+        "writing a cover letter",
+        "to write a cover letter",
+        "a cover letter",
+        "you must write a cover letter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parallelism অনুযায়ী তালিকার সকল আইটেম একই grammatical ক্যাটাগরির হতে হবে।"
+    },
+    {
+      "id": 34,
+      "subject": "English",
+      "question": "You will not get a high score in the language proficiency test ______ you practice writing daily.",
+      "options": [
+        "if",
+        "unless",
+        "without",
+        "provided"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Unless' অর্থ 'if not' (যদি না)। বাক্যটির অর্থ অনুযায়ী প্রতিদিন অনুশীলন না করলে ভালো স্কোর পাওয়া যাবে না।"
+    },
+    {
+      "id": 35,
+      "subject": "English",
+      "question": "Which of the following sentences contains a ditransitive verb?",
+      "options": [
+        "The teacher explained the complex grammar topic.",
+        "The student scored excellent marks in the exam.",
+        "The consultant provided the candidate with valuable advice.",
+        "The professor handed the student his university recommendation letter."
+      ],
+      "correctIndex": 3,
+      "explanation": "Ditransitive verb-এর দুটি object থাকে (indirect: the student, direct: recommendation letter)।"
+    },
+    {
+      "id": 36,
+      "subject": "English",
+      "question": "The professor explained __how the data should be analyzed__. The underlined part is a/an ______.",
+      "options": [
+        "Adjective Clause",
+        "Adverbial Clause",
+        "Noun Clause",
+        "Coordinate Clause"
+      ],
+      "correctIndex": 2,
+      "explanation": "underlined অংশটি main verb 'explained' এর object হিসেবে কাজ করছে, তাই এটি Noun clause।"
+    },
+    {
+      "id": 37,
+      "subject": "English",
+      "question": "The authority postponed the university admission test __on account of the sudden strike__. The underlined part is a/an ______.",
+      "options": [
+        "Noun Phrase",
+        "Adjectival Phrase",
+        "Prepositional Phrase",
+        "Adverbial Phrase"
+      ],
+      "correctIndex": 3,
+      "explanation": "'on account of the sudden strike' পুরো অংশটি 'why' বা 'কারণে' প্রশ্নের উত্তর দিচ্ছে, তাই এটি Adverbial phrase।"
+    },
+    {
+      "id": 38,
+      "subject": "English",
+      "question": "Nobody attended the critical seminar on Dhaka University student politics, ______?",
+      "options": [
+        "did they",
+        "didn't they",
+        "did he",
+        "didn't he"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Nobody' negative শব্দ, তাই tag-এ affirmative হবে। 'Nobody' এর পরিবর্তে 'they' বসে।"
+    },
+    {
+      "id": 39,
+      "subject": "English",
+      "question": "Change into a Complex sentence: \"In spite of preparing meticulously, he failed the university admission test.\"",
+      "options": [
+        "He prepared meticulously but he failed the university admission test.",
+        "Although he prepared meticulously, he failed the university admission test.",
+        "Because he prepared meticulously, he failed the university admission test.",
+        "He failed the university admission test despite his meticulous preparation."
+      ],
+      "correctIndex": 1,
+      "explanation": "'In spite of' কে Complex করতে 'Although/Though' ব্যবহার করা হয়।"
+    },
+    {
+      "id": 40,
+      "subject": "English",
+      "question": "Identify the incorrect part of the sentence. If (a) __one__ wants to succeed in the competitive admission test, (b) __he__ must dedicate (c) __oneself__ to consistent smart (d) __work__.",
+      "options": [
+        "one",
+        "he",
+        "oneself",
+        "work"
+      ],
+      "correctIndex": 2,
+      "explanation": "he এর reflexive pronoun হলো himself।"
+    },
+    {
+      "id": 41,
+      "subject": "English",
+      "question": "The authority needs to implement ______ security measures to control the sudden crisis on campus.",
+      "options": [
+        "lenient",
+        "lax",
+        "stringent",
+        "fragile"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংকট নিয়ন্ত্রণের জন্য কঠোর বা 'stringent' নিরাপত্তার প্রয়োজন।"
+    },
+    {
+      "id": 42,
+      "subject": "English",
+      "question": "Which of the following words is an example of a Common Gender?",
+      "options": [
+        "Tsar",
+        "Monarch",
+        "Sultan",
+        "Emperor"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Monarch' দিয়ে রাজা বা রানী উভয়কেই বোঝানো যায়, তাই এটি Common gender।"
+    },
+    {
+      "id": 43,
+      "subject": "English",
+      "question": "What is the plural form of the compound noun \"Commander-in-chief\"?",
+      "options": [
+        "Commander-in-chiefs",
+        "Commanders-in-chief",
+        "Commanders-in-chiefs",
+        "Commander-ins-chief"
+      ],
+      "correctIndex": 1,
+      "explanation": "Compound noun-এর মূল শব্দের সাথে 's' যোগ করে plural করতে হয়।"
+    },
+    {
+      "id": 44,
+      "subject": "English",
+      "question": "What figure of speech is represented in the phrase \"a deeply superficial person\"?",
+      "options": [
+        "Oxymoron",
+        "Paradox",
+        "Metaphor",
+        "Onomatopoeia"
+      ],
+      "correctIndex": 0,
+      "explanation": "পাশাপাশি দুটি বিপরীতধর্মী শব্দ (deeply ও superficial) ব্যবহৃত হওয়ায় এটি Oxymoron।"
+    },
+    {
+      "id": 45,
+      "subject": "English",
+      "question": "Combine the following three sentences into one sentence without changing their original meaning. The woman lost her purse. She reported the matter to the police. She hoped to recover it.",
+      "options": [
+        "Having lost her purse, the woman reported the matter to the police in the hope of recovering it.",
+        "The woman reported the police because they had lost her purse.",
+        "Losing the police, the woman reported her purse in the hope of recovering it.",
+        "The woman recovered her purse after reporting that the police had lost it."
+      ],
+      "correctIndex": 0,
+      "explanation": "Having lost her purse দ্বারা পার্স হারানোর কাজটি আগে ঘটেছে বোঝায়। In the hope of recovering it দ্বারা পার্সটি ফিরে পাওয়ার আশায় পুলিশকে বিষয়টি জানানোর উদ্দেশ্য বোঝায়। তাই মূল তিনটি বাক্যের অর্থ অক্ষুণ্ণ রয়েছে।"
+    },
+    {
+      "id": 46,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He was the three hundredth and first participant.",
+        "He was the three hundred and first participant.",
+        "He was the three hundreds and first participant.",
+        "He was the three hundred-one participant."
+      ],
+      "correctIndex": 1,
+      "explanation": "301-এর ordinal form = three hundred and first।"
+    },
+    {
+      "id": 47,
+      "subject": "English",
+      "question": "Cartographer : Map :: Lexicographer : ______",
+      "options": [
+        "Language",
+        "Dictionary",
+        "Literature",
+        "Grammar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cartographer মানচিত্র তৈরি করেন (Map), তেমনি Lexicographer অভিধান তৈরি বা সংকলন করেন (Dictionary)।"
+    },
+    {
+      "id": 48,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "This is one of the best books, that I have ever read.",
+        "This is one of the best books which I have ever read.",
+        "This is one of the better books that I have ever read.",
+        "This is one of the best book that I have ever read."
+      ],
+      "correctIndex": 1,
+      "explanation": "One of the best books একটি superlative expression। এর পরে restrictive relative clause-এ which ব্যবহার করা যায়। A-তে that-এর আগে অপ্রয়োজনীয় comma বসেছে, C-তে better এবং D-তে book ব্যবহারে ভুল রয়েছে।"
+    },
+    {
+      "id": 49,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The population of Dhaka is greater than Chattogram.",
+        "The population of Dhaka is greater than that of Chattogram.",
+        "Dhaka's population is greater than Chattogram.",
+        "The population of Dhaka is more than Chattogram."
+      ],
+      "correctIndex": 1,
+      "explanation": "এখানে Dhaka ও Chattogram নয়, তাদের জনসংখ্যার তুলনা করা হয়েছে। তাই পুনরুক্তি এড়াতে that of Chattogram ব্যবহার করা হয়েছে। এখানে that দ্বারা the population বোঝানো হয়েছে।"
+    },
+    {
+      "id": 50,
+      "subject": "English",
+      "question": "The plural form of 'Mother-in-law' is —",
+      "options": [
+        "Mothers-in-law",
+        "Mother-in-laws",
+        "Mothers-in-laws",
+        "Mothes-in-law"
+      ],
+      "correctIndex": 0,
+      "explanation": "Compound noun-এর ক্ষেত্রে মূল শব্দের (principal word) সাথে 's' যোগ করে plural করতে হয়।"
+    },
+    {
+      "id": 51,
+      "subject": "English",
+      "question": "Fill in the blank: \"He speaks as if he ______ everything.\"",
+      "options": [
+        "knows",
+        "knew",
+        "has known",
+        "had known"
+      ],
+      "correctIndex": 1,
+      "explanation": "'As if / As though'-এর আগের অংশ Present Indefinite হলে পরের অংশে Past Indefinite বসে।"
+    },
+    {
+      "id": 52,
+      "subject": "English",
+      "question": "Combine the following three sentences into one sentence without changing their original meaning. The road was flooded. We could not reach the village. The villagers needed urgent help.",
+      "options": [
+        "As the road was flooded, we could not reach the village where the villagers needed urgent help.",
+        "The villagers flooded the road because we could not reach them for help.",
+        "We reached the village despite the flooded road and helped the villagers.",
+        "Being unable to help, the road was flooded by the villagers."
+      ],
+      "correctIndex": 0,
+      "explanation": "As the road was flooded দ্বারা রাস্তা প্লাবিত হওয়ার কারণ এবং we could not reach the village দ্বারা তার ফল বোঝানো হয়েছে। Where the villagers needed urgent help দ্বারা গ্রামটির পরিচয় ও গ্রামবাসীদের জরুরি সাহায্যের প্রয়োজনীয়তা প্রকাশ পেয়েছে। তাই মূল অর্থ ঠিক রয়েছে।"
+    },
+    {
+      "id": 53,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The number of unemployed people have increased.",
+        "He is good in mathematics.",
+        "I would rather stay at home than go outside.",
+        "He denied to have taken the money."
+      ],
+      "correctIndex": 2,
+      "explanation": "Would rather + base form of verb + than + base form of verb হয়।\nএখানে, a) The number singular, তাই have নয়, has হবে। b) Good at mathematics হবে। d) Denied taking / having taken the money হবে।"
+    },
+    {
+      "id": 54,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The principal, along with the teachers, were present.",
+        "She is capable to solve the problem.",
+        "The man whom you spoke to has arrived.",
+        "He behaves as if he is the owner of the company."
+      ],
+      "correctIndex": 2,
+      "explanation": "Speak to একটি prepositional verb। এখানে whom preposition to-এর object হিসেবে ব্যবহৃত হয়েছে।\na) Principal singular, তাই were নয়, was হবে।\nb) Capable of + gerund হয়; তাই capable of solving হবে।\nd) অবাস্তব বা কাল্পনিক পরিস্থিতিতে as if he were হবে।"
+    },
+    {
+      "id": 55,
+      "subject": "English",
+      "question": "Which sentence contains a present participial phrase?",
+      "options": [
+        "Reading books is beneficial.",
+        "I enjoy reading books.",
+        "Reading the newspaper, he drank tea.",
+        "His reading of the newspaper surprised me."
+      ],
+      "correctIndex": 2,
+      "explanation": "Reading the newspaper একটি Present Participial Phrase, যা he-এর কাজের অবস্থা বোঝায়। এখানে এটি drank verb টির subject কে বর্ণনা করছে।"
+    },
+    {
+      "id": 56,
+      "subject": "English",
+      "question": "The feminine gender of 'Bachelor' is —?",
+      "options": [
+        "Bachelorette",
+        "Spinster",
+        "Maid",
+        "Lady"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bachelor এর feminine gender হলো Spinster."
+    },
+    {
+      "id": 57,
+      "subject": "English",
+      "question": "Which sentence contains redundancy?",
+      "options": [
+        "We discussed the issue thoroughly.",
+        "We discussed about the issue thoroughly.",
+        "We talked about the issue thoroughly.",
+        "We examined the issue thoroughly."
+      ],
+      "correctIndex": 1,
+      "explanation": "Discuss একটি transitive verb, তাই এর পরে সরাসরি object বসে; about ব্যবহারের প্রয়োজন নেই।"
+    },
+    {
+      "id": 58,
+      "subject": "English",
+      "question": "The train was travelling ______ a speed of 100 kilometres per hour.",
+      "options": [
+        "with",
+        "in",
+        "at",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "নির্দিষ্ট rate/speed বোঝাতে at ব্যবহৃত হয়।"
+    },
+    {
+      "id": 59,
+      "subject": "English",
+      "question": "OBSEQUIOUS : SUBMISSIVE :: ______ : DETERMINED",
+      "options": [
+        "Fawning",
+        "Intransigent",
+        "Indifferent",
+        "Vacillating"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obsequious মানে অতিরিক্ত অনুগত (Submissive)। একইভাবে, Determined এর অর্থ যার সাথে মেলে তা হলো Intransigent (অনড় বা অবিচল)।"
+    },
+    {
+      "id": 60,
+      "subject": "English",
+      "question": "Choose the grammatically correct sentence.",
+      "options": [
+        "Walking down the street, the tall buildings impressed me.",
+        "Walking down the street, I was impressed by the tall buildings.",
+        "Walking down the street, the tall buildings were impressive to me.",
+        "While walking down the street, the beauty of the buildings impressed me."
+      ],
+      "correctIndex": 1,
+      "explanation": "Walking down the street একটি participial phrase, যা বাক্যের subject I-কে নির্দেশ করে। অর্থাৎ, রাস্তায় হাঁটছিলাম আমি, ভবনগুলো নয়। তাই এখানে dangling modifier-এর সমস্যা নেই।"
+    }
+  ]
+}

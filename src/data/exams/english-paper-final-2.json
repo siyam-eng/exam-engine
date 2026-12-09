@@ -1,0 +1,782 @@
+{
+  "examTitle": "Focus English Paper Final 02",
+  "durationMinutes": 45,
+  "negativeMark": 0.25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Reading Passage (Questions 1–5)",
+      "text": "Two great centuries of civilization under the Roman Empire were Rome itself in the West and Byzantium (present-day Istanbul) in the East. The arts had reached supreme heights in the first century B.C. But when Rome fell to invading barbarians it's culture died with it, and the Dark Ages submerged most of Europe for hundreds of years. A large part of the Empire was gradually restored under King Charlemagne in the late and early ninth centuries, and the culture of Byzantium, which had continued to flourish, began to filter through to the west."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "In which of the following periods had the arts developed greatly?",
+      "options": [
+        "During 100 BC",
+        "During 101 BC",
+        "During 1000 BC",
+        "During 1 BC"
+      ],
+      "correctIndex": 3,
+      "explanation": "d) During 1 BC\nউল্লেখ আছে “arts had reached supreme heights in the first century B.C.” – অর্থাৎ ১ম শতাব্দী খ্রিস্টপূর্ব।"
+    },
+    {
+      "id": 2,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "According to the passage, the culture of the Roman Empire was destroyed by.",
+      "options": [
+        "natural catastrophe",
+        "civil war",
+        "religious conflicts",
+        "an act of invasion"
+      ],
+      "correctIndex": 3,
+      "explanation": "d) an act of invasion\nরোম বর্বর আক্রমণকারীদের (invading barbarians) হাতে পতিত হয়–অর্থাৎ আক্রমণের কারণে।"
+    },
+    {
+      "id": 3,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "The empire was greatly re-established",
+      "options": [
+        "in the Dark Ages",
+        "because of Byzantium culture",
+        "by King Charlemagne",
+        "in the 1st century BC"
+      ],
+      "correctIndex": 2,
+      "explanation": "c) by King Charlemagne\nউল্লেখ আছে Empire পুনরুদ্ধার হয় “under King Charlemagne”।"
+    },
+    {
+      "id": 4,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "In the passage the word “submerged” means",
+      "options": [
+        "engulfed",
+        "pushed under water",
+        "joined",
+        "raised"
+      ],
+      "correctIndex": 0,
+      "explanation": "a) engulfed\n“Dark Ages submerged most of Europe” – এখানে submerged মানে গ্রাস করা/আবৃত করা।"
+    },
+    {
+      "id": 5,
+      "subject": "English",
+      "passageId": "p1",
+      "question": "Which of the following statements is true?",
+      "options": [
+        "Roman culture continued to flourish during the Dark Ages",
+        "Byzantium fell to the invading barbarians",
+        "Byzantium culture continued to flourish during the Dark Ages",
+        "Byzantium was destroyed during The Dark Ages"
+      ],
+      "correctIndex": 2,
+      "explanation": "c) Byzantium culture continued to flourish...\nপ্যাসেজে বলা হয়েছে Byzantium-এর সংস্কৃতি বিকশিত হতে থাকে (continued to flourish)।"
+    },
+    {
+      "id": 6,
+      "subject": "English",
+      "question": "Synonym of BONHOMIE is—",
+      "options": [
+        "Friendliness",
+        "Wrath",
+        "Very",
+        "Greed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bonhomie অর্থ বন্ধুত্বপূর্ণ আবেগ এবং friendliness অর্থ বন্ধুভাবাপন্নতা। Wrath অর্থ ক্রোধ, very অর্থ খুব, greed অর্থ লোভ বা লিপ্সা।"
+    },
+    {
+      "id": 7,
+      "subject": "English",
+      "question": "Choose the best alternative to express the meaning of the word ‘Sporadic’—.",
+      "options": [
+        "Consistent",
+        "Uniform",
+        "Frequent",
+        "Scattered"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 8,
+      "subject": "English",
+      "question": "What kind of man is quite the opposite type of ‘supercilious’?",
+      "options": [
+        "Affable",
+        "Haughty",
+        "Disdainful",
+        "Wicked"
+      ],
+      "correctIndex": 0,
+      "explanation": "Supercilious- অহংকারী আচরণ, Affable- বন্ধুত্বপূর্ণ আচরণ।"
+    },
+    {
+      "id": 9,
+      "subject": "English",
+      "question": "Anything ‘Pernicious’ tends to injure or destroy. Something which has no such harmful effect is—",
+      "options": [
+        "innocuous",
+        "innocent",
+        "immaculate",
+        "salutary"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pernicious অর্থ ‘যা ক্ষতি করে বা ধ্বংস করে’। Innocuous অর্থ ক্ষতি করে না এমন।"
+    },
+    {
+      "id": 10,
+      "subject": "English",
+      "question": "Identify the correct antonym for the word ‘PROFLIGATE’",
+      "options": [
+        "Aggravate",
+        "Frugal",
+        "Criticize",
+        "Copious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profligate (অপব্যয়ী)-এর বিপরীত শব্দ হলো frugal (মিতব্যয়ী)। অন্যদিকে, aggravate অর্থ উত্ত্যক্ত করা, তীব্রতর করা, অবস্থার অবনতি ঘটানো, criticise অর্থ সমালোচনা করা এবং compious অর্থ প্রচুর।"
+    },
+    {
+      "id": 11,
+      "subject": "English",
+      "question": "Which of the following is a synonym for the word ‘IRRITATE’?",
+      "options": [
+        "Vex",
+        "Ease",
+        "Facilitate",
+        "Reject"
+      ],
+      "correctIndex": 0,
+      "explanation": "Irritate (জ্বালাতন করা, বিরক্ত করা)-এর synonym হলো vex (বিরক্ত করা, জ্বালাতন করা)। অন্যদিকে ease অর্থ আরাম, facilitate অর্থ সহজতর করা এবং reject অর্থ প্রত্যাখ্যান করা।"
+    },
+    {
+      "id": 12,
+      "subject": "English",
+      "question": "Find out the odd word from the options—",
+      "options": [
+        "Perceptive",
+        "Insightful",
+        "Discerning",
+        "Cunning"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perceptive, insightful এবং discerning শব্দগুলো সমার্থক যেগুলোর অর্থ উপলব্ধিজাত; উপলব্ধির ক্ষমতাসম্পন্ন। অন্যদিকে cunning অর্থ ধূর্ত। সুতরাং সঠিক আলাদা শব্দটি হলো cunning।"
+    },
+    {
+      "id": 13,
+      "subject": "English",
+      "question": "The opposite word of ‘virtuous’ is:",
+      "options": [
+        "sinful",
+        "dishonest",
+        "coward",
+        "hypocrite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Virtuous (পুণ্য, পবিত্র, সৎ)- এর opposite word হলো dishonest (অসৎ, অসাধু, প্রতারণামূলক)। তাছাড়া sinful অর্থ অন্যায়, অনাচারী; coward অর্থ ভীরু আর hypocrite অর্থ ভণ্ড; বকধার্মিক।"
+    },
+    {
+      "id": 14,
+      "subject": "English",
+      "question": "‘To have a screw loose’ means—",
+      "options": [
+        "be slightly eccentric",
+        "be lightly tied",
+        "be slightly lose",
+        "be a bit wrong"
+      ],
+      "correctIndex": 0,
+      "explanation": "‘To have a screw loose’ অর্থ আচরণে সামান্য অন্যরকম হওয়া।"
+    },
+    {
+      "id": 15,
+      "subject": "English",
+      "question": "What is the synonym of the word ‘erudite’?",
+      "options": [
+        "Knowledgeable",
+        "Angry",
+        "Illiterate",
+        "Smart"
+      ],
+      "correctIndex": 0,
+      "explanation": "Erudite (জ্ঞানী, পণ্ডিত, বিদ্বান)-এর সমার্থক শব্দ Knowledge (বুদ্ধিমান)। অন্যদিকে angry অর্থ রাগান্বিত, illiterate অর্থ নিরক্ষর, এবং smart অর্থ সুদর্শন।"
+    },
+    {
+      "id": 16,
+      "subject": "English",
+      "question": "The antonym for ‘devoid’ is–",
+      "options": [
+        "latent",
+        "suspecting",
+        "full of",
+        "evident"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 17,
+      "subject": "English",
+      "question": "His initiative is __praiseworthy__ all through the country. Here ‘praiseworthy’ means:",
+      "options": [
+        "Trustworthy",
+        "Presentable",
+        "Critical",
+        "Admirable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Presentable (প্রশংসাযোগ্য)-এর সমার্থক শব্দ হলো admirable (প্রশংসা করা যায় এমন)। অন্যদিকে trustworthy অর্থ বিশ্বাসযোগ্য, presentable-অর্থ উপস্থাপনযোগ্য এবং critical অর্থ জটিল।"
+    },
+    {
+      "id": 18,
+      "subject": "English",
+      "question": "Most nearly opposite word of ‘Banal’ is—",
+      "options": [
+        "Sincere",
+        "Wealthy",
+        "Trustworthy",
+        "Extraordinary"
+      ],
+      "correctIndex": 3,
+      "explanation": "‘Banal’ শব্দের অর্থ গতানুগতিক/সাধারণ, যার সম্পূর্ণ বিপরীত অর্থ প্রকাশক শব্দ হলো Extraordinary– অসাধারণ। অন্যদিকে sincere– অকৃত্রিম/আন্তরিক, wealthy– ধনী, trustworthy– বিশ্বাসযোগ্য।"
+    },
+    {
+      "id": 19,
+      "subject": "English",
+      "question": "The Synonym of ‘homogeneous’ is—",
+      "options": [
+        "heterogeneous",
+        "ingenious",
+        "indigenous",
+        "similar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Homogeneous (সমজাতীয়; সমজাতিক)-এর সমার্থক শব্দ হলো similar (একই; সদৃশ্য)। Heterogeneous অর্থ বিভিন্ন উপাদানে গঠিত, ingenious অর্থ বিচক্ষণ আর indigeneious অর্থ দেশ।"
+    },
+    {
+      "id": 20,
+      "subject": "English",
+      "question": "What is the antonym of the word ‘Rigid’?",
+      "options": [
+        "Flexible",
+        "Hard",
+        "Inferiority",
+        "Short"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rigid (অনমনীয়, বাঁকানো যাবে না এমন)-এর বিপরীত অর্থবোধক শব্দ হলো flexible (নমনীয়, নম্য)। অন্যদিকে lard অর্থ কঠোর, inferiority অর্থ হীনমন্যতাবোধ আর short অর্থ খাটো, খর্ব।"
+    },
+    {
+      "id": 21,
+      "subject": "English",
+      "question": "If a substance is cohesive, it tends to ______.",
+      "options": [
+        "retain heat",
+        "bend without much difficulty",
+        "stick together",
+        "break easily"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cohesive- দৃঢ়ভাবে একত্রে লেগে থাকে এমন, Retain heat- তাপ অব্যাহত রাখা, Bend without too much difficulty- খুব বেশি কাঠিন্য ছাড়াই বাঁকা হয়, Stick together- একত্রে লেগে থাকা, Break easily- সহজেই ভেঙে যায়। যে জিনিস Cohesive (দৃঢ়ভাবে লেগে থাকে) তা অবশ্যই stick together (একত্রে লেগে থাকে)।"
+    },
+    {
+      "id": 22,
+      "subject": "English",
+      "question": "One who eats human flesh is called-",
+      "options": [
+        "beast",
+        "cannibal",
+        "voracious",
+        "carnivorous"
+      ],
+      "correctIndex": 1,
+      "explanation": "beast- পশু; cannibal- নরখাদক; voracious- অতিলোভী/ পেটুক; carnivorous- মাংসাশী।"
+    },
+    {
+      "id": 23,
+      "subject": "English",
+      "question": "The word ‘apiculture’ is related to:",
+      "options": [
+        "The culture of apple",
+        "The culture for fish",
+        "The culture of bees for honey",
+        "The culture of agriculture"
+      ],
+      "correctIndex": 2,
+      "explanation": "apiculture- মৌমাছি পালনবিদ্যা।"
+    },
+    {
+      "id": 24,
+      "subject": "English",
+      "question": "Millennium is a period of —",
+      "options": [
+        "100 year",
+        "1000 year",
+        "1 million year",
+        "1 billion year"
+      ],
+      "correctIndex": 1,
+      "explanation": "100 বছর সময়কালকে Centenary, ১০০০ বছর সময়কালকে Millennium বা সহস্রাব্দ, ১ মিলিয়ন বা দশ লক্ষ বছর সময়কালকে Megannum এবং ১ বিলিয়ন বা ১০০ কোটি বছর সময়কালকে Gigannum বলে।"
+    },
+    {
+      "id": 25,
+      "subject": "English",
+      "question": "Translate into English “আমি তাকে গান গাইতে দেখেছিলাম”-",
+      "options": [
+        "I saw him to sing.",
+        "I saw him singing.",
+        "I saw him when he was singing",
+        "Both ‘A’ and ‘C’"
+      ],
+      "correctIndex": 1,
+      "explanation": "See/hear/watch + object verb + ing সেই হিসেবে option (B) সঠিক।"
+    },
+    {
+      "id": 26,
+      "subject": "English",
+      "question": "Which of the following is a correct proverb?",
+      "options": [
+        "Fools rush in where angels fear to tread.",
+        "Fools rush in where and angel fears to tread.",
+        "A fool rushes in where an angel fears to tread.",
+        "Fools rush is where the angels fears to tread."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fools rush in where angels fear to tread- হাতি- ঘোড়া গেল তল, মশা বলে কত জল।"
+    },
+    {
+      "id": 27,
+      "subject": "English",
+      "question": "Identify the word which is spelt incorrectly:",
+      "options": [
+        "Consciencious",
+        "Perseverance",
+        "Convalescence",
+        "Maintenance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Commentary: অশুদ্ধ বানান হলো Conscientious। যার সঠিক বানান Consci-en-tious যার অর্থ বিবেক বুদ্ধি সম্পন্ন। অন্যান্য অপশনগুলো হলো- Perseverance- অধ্যবসায়, Convalescence- আরোগ্যলাভ বা রোগমুক্তি এবং Maintenance- রক্ষণাবেক্ষণ।"
+    },
+    {
+      "id": 28,
+      "subject": "English",
+      "question": "Identify the word which is spelt incorrectly?",
+      "options": [
+        "Fluctuation",
+        "Remission",
+        "Ocassion",
+        "Decision"
+      ],
+      "correctIndex": 2,
+      "explanation": "Commentary: প্রশ্নের আবেদন অনুযায়ী ভুল বানান Ocassion, এর শুদ্ধরূপ Occasion। অর্থাৎ ডাবল cc কিন্তু সিঙ্গেল s হবে। যার অর্থ উপলক্ষ বা কোন ঘটনার উপযুক্ত কারণ। অন্য বানানগুলো- Fluctuation- ওঠা-নামা, Remission- অব্যাহতি বা উপশম, Decision- সিদ্ধান্ত।"
+    },
+    {
+      "id": 29,
+      "subject": "English",
+      "question": "Identify the correctly spelt word.",
+      "options": [
+        "Horroscope",
+        "Pneumonia",
+        "Occassion",
+        "Embarass"
+      ],
+      "correctIndex": 1,
+      "explanation": "Commentary: P-neu-mo-nia সঠিক (মূল গ্রীক শব্দের ঐতিহ্যের অনুকরণে চ এর উচ্চারণ উহ্য থাকবে)। এর অর্থ ফুসফুসের সংক্রমণ/ প্রদাহ ঘটিত রোগ। অন্য অপশন গুলোর সঠিক বানান- Horoscope- রাশিচক্র, কোষ্ঠী। Embarrass- বিব্রত করা, লজ্জায় ফেলা। Occasion- উপলক্ষ, ঘটনার উপযুক্ত কারণ।"
+    },
+    {
+      "id": 30,
+      "subject": "English",
+      "question": "Find the incorrectly spelt word.",
+      "options": [
+        "etiquette",
+        "nightmare",
+        "questionnaire",
+        "menifestation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Commentary: etiquette- শিষ্টাচার; nightmare- দুঃস্বপ্ন; questionnaire- প্রশ্নমালা; menifestation এর শুদ্ধ বানান manifestation- ইস্তেহার/প্রতিফলন।"
+    },
+    {
+      "id": 31,
+      "subject": "English",
+      "question": "Which of these words is misspelt?",
+      "options": [
+        "committee",
+        "concieve",
+        "recommendation",
+        "academy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Commentary: শুদ্ধ বানান এবং অর্থ- committee- কমিটি; Conceive- গর্ভধারণ করা; recommendation- সুপারিশ; academy- শিক্ষা প্রতিষ্ঠান।"
+    },
+    {
+      "id": 32,
+      "subject": "English",
+      "question": "Assert : Dissent",
+      "options": [
+        "Affirm : Object",
+        "Reject : Disapprove",
+        "Acknowledge : Recognize",
+        "Endorse : Ratify"
+      ],
+      "correctIndex": 0,
+      "explanation": "Q: দৃঢ়তা সহকারে বলা : আপত্তি করা a) দৃঢ়তা সহকারে বলা : আপত্তি করা b) প্রত্যাখ্যান করা : নিন্দা করা c) প্রাপ্তীস্বীকার করা : স্বীকার করা d) অনুমোদন করা : অনুমোদন করা"
+    },
+    {
+      "id": 33,
+      "subject": "English",
+      "question": "Funds : Embezzled",
+      "options": [
+        "ransom : prey",
+        "writing : plagiarized",
+        "truth : hidden",
+        "loot : buried"
+      ],
+      "correctIndex": 1,
+      "explanation": "Q: তহবিল : আত্মসাৎ করা হয়েছে এমন a) মুক্তিপণ : শিকার b) লেখা: লেখার ধারণা চুরি করা হয়েছে এমন c) সত্য : গুপ্ত d) ডাকাতি করা : লুকায়িত।\nকোন Funds কে নিজের কাজে লাগানো হলে তা embezzled হয় আর অন্যের writing কে নিজের নামে চালানো হলে তা plagiarized হয়।"
+    },
+    {
+      "id": 34,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He refrained to take any drastic action.",
+        "He refrained on taking any drastic action.",
+        "He refrained in taking any drastic action.",
+        "He refrained from taking any drastic action."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 35,
+      "subject": "English",
+      "question": "She availed herself ______ the opportunity.",
+      "options": [
+        "for",
+        "for",
+        "with",
+        "from"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 36,
+      "subject": "English",
+      "question": "A philosopher ponders ______ the meaning of life.",
+      "options": [
+        "in",
+        "on",
+        "by",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "dawn on/upon (sb)- স্পষ্ট/প্রতিভাত হতে শুরু করা; ponder about/on/over- গভীরভাবে ভাবা, বিবেচনা করা"
+    },
+    {
+      "id": 37,
+      "subject": "English",
+      "question": "Customs differ ______ country ______ country.",
+      "options": [
+        "from, of",
+        "in, to",
+        "from, to",
+        "between, and"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 38,
+      "subject": "English",
+      "question": "School children ______ general are lively and sportive.",
+      "options": [
+        "for",
+        "of",
+        "by",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 39,
+      "subject": "English",
+      "question": "She looked the phone number ______ in the diary.",
+      "options": [
+        "of",
+        "up",
+        "about",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 40,
+      "subject": "English",
+      "question": "Don’t put ______ until tomorrow what you can do today.",
+      "options": [
+        "down",
+        "up",
+        "out",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 41,
+      "subject": "English",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He ran for debt.",
+        "He ran at debt",
+        "He ran from debt.",
+        "He ran into debt."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 42,
+      "subject": "English",
+      "question": "'A needle in a haystack' means ______.",
+      "options": [
+        "unusually comfortable to live in",
+        "extraordinarily beautiful to look at",
+        "extremely difficult to find out",
+        "forceful entry into a house"
+      ],
+      "correctIndex": 2,
+      "explanation": "A needle in a haystack = খড়ের গাদার মধ্যে সূচ খোঁজা অর্থাৎ খুঁজে বের করা খুব কঠিন। তাই উত্তর c হবে।"
+    },
+    {
+      "id": 43,
+      "subject": "English",
+      "question": "What is the meaning of the idiom 'to follow your nose'?",
+      "options": [
+        "to discover something",
+        "to follow your instincts",
+        "to smell something",
+        "to suspect a trick"
+      ],
+      "correctIndex": 1,
+      "explanation": "to follow your nose = to follow your instincts = নাক বরাবর চলা, সহজাত প্রবৃত্তি অনুসরণ করা।"
+    },
+    {
+      "id": 44,
+      "subject": "English",
+      "question": "‘Magnus opus’ means —",
+      "options": [
+        "misunderstand",
+        "best work",
+        "magnolia",
+        "first work"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 45,
+      "subject": "English",
+      "question": "‘Posthumous’ means—",
+      "options": [
+        "human qualities",
+        "occurring before birth",
+        "occurring after death",
+        "being rational"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 46,
+      "subject": "English",
+      "question": "‘তুইই যত নষ্টের গোড়া’- Appropriate translation is—",
+      "options": [
+        "It is you who are at the root of all mischiefs.",
+        "You are at the root of all mischiefs.",
+        "It is you who is at the root of all mischiefs.",
+        "It is you who are at the root of all mischief."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 47,
+      "subject": "English",
+      "question": "অতি আদরে ছেলেটি গোল্লায় গেল।",
+      "options": [
+        "Too much care has downed.",
+        "Too much indulgence has spoiled the boy.",
+        "Very much indulgence has spoiled the boy.",
+        "Too many indulgence has got the boy down."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 48,
+      "subject": "English",
+      "question": "Choose correct translation-",
+      "options": [
+        "Rahim began weeping lest Rahima will forget him.",
+        "Rahim began to weep lest Rahima should forget him.",
+        "Rahim start to weep lest Rahima might forget him.",
+        "Rahim began to cry that Rahima might forget him."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 49,
+      "subject": "English",
+      "question": "Dogs bark, what do horses do?",
+      "options": [
+        "Hum",
+        "Neigh",
+        "Hiss",
+        "Croak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 50,
+      "subject": "English",
+      "question": "What is the sound made by a goat?",
+      "options": [
+        "Hooting",
+        "Cooing",
+        "Squeaking",
+        "Bleating"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 51,
+      "subject": "English",
+      "question": "The argument is __logical__. Choose opposite meaning of underlined the word.",
+      "options": [
+        "unfair",
+        "unacceptable",
+        "immoral",
+        "irrational"
+      ],
+      "correctIndex": 3,
+      "explanation": "Logical- যৌক্তিক; unfair- অন্যায়; unacceptable- অগ্রহণযোগ্য; immoral- অনৈতিক; irrational- অযৌক্তিক"
+    },
+    {
+      "id": 52,
+      "subject": "English",
+      "question": "Camping ______ usually provide facilities ______ entertainment.",
+      "options": [
+        "site, for",
+        "sight, in",
+        "sites, for",
+        "sites, at"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 53,
+      "subject": "English",
+      "question": "The ______ character in the movie is a middle-aged woman.",
+      "options": [
+        "principles",
+        "principal",
+        "principle",
+        "princepal"
+      ],
+      "correctIndex": 1,
+      "explanation": "নিচে অতিরিক্ত তথ্যের ব্যাখ্যা দেওয়া হলো: persecute অর্থ জাতি, ধর্ম বা রাজনৈতিক কারণে কাউকে চরম নির্যাতন করা বা হয়রানি করা। prosecute অর্থ কাউকে আদালতে ফৌজদারি অপরাধে অভিযুক্ত করা।"
+    },
+    {
+      "id": 54,
+      "subject": "English",
+      "question": "Lynda had to ______ eating apples after the orthodontist put braces on her teeth.",
+      "options": [
+        "quit",
+        "quite",
+        "quiet",
+        "none"
+      ],
+      "correctIndex": 0,
+      "explanation": "had to এর পরে verb এর base form বসে। এখানে একমাত্র quit ই হচ্ছে base form।"
+    },
+    {
+      "id": 55,
+      "subject": "English",
+      "question": "He devised an ______ scheme whereby the rate of unemployment in the country could be brought down sharply.",
+      "options": [
+        "irrelevant",
+        "unstable",
+        "ingenious",
+        "unfamed"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রদত্ত অপশনগুলোর অর্থ irrelevant— অপ্রাসঙ্গিক, unstable— অস্থিতিশীল, ingunious— প্রতিভাশালী, unfamed— অখ্যাত। বাক্যটি অর্থপূর্ণ করার জন্য ingenious হবে সঠিক এর ফলে বাক্যটির অর্থ তিনিট একটি বিচক্ষণ পরিকল্পনা উদ্ভাবন করেছেন যার মাধ্যমে প্রবলভাবে দেশের বেকারত্বের হার কমিয়ে আনা হবে।"
+    },
+    {
+      "id": 56,
+      "subject": "English",
+      "question": "After making ______ remarks to the President, the reporter was not invited to return to the. White House pressroom.",
+      "options": [
+        "hospitable",
+        "itinerant",
+        "enterprising",
+        "irreverent"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাক্যটিতে বলা হচ্ছে যে, প্রেসিডেন্টের প্রতি— মন্তব্যের কারণে, রিপোর্টারকে হোয়াইট হাউজ সংবাদ সম্মেলনে আমন্ত্রণ জানানো হয়নি। অর্থাৎ irreverent (অসম্মানজনক, অশ্রদ্ধ) বসালে পূর্ণতা পায়। অন্যদিকে hospitable অর্থ অতিথিপরায়ণ, itinerant অর্থ ভ্রমণকারী এবং enterprising অর্থ উদ্যমী, তৎপরতা ইত্যাদি।"
+    },
+    {
+      "id": 57,
+      "subject": "English",
+      "question": "With her ______ eyesight, Krystyna spotted a trio of deer on the hillside and she reduced the speed of her car.",
+      "options": [
+        "inferior",
+        "keen",
+        "impressionable",
+        "ductile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keen eyesight (তীক্ষ্ণদৃষ্টি) যোগে প্রদত্ত বাক্যটির অর্থ হবে ‘ক্রিস্টিনা পাহাড়ের পাদদেশে তার তীক্ষ্ণদৃষ্টি দ্বারা তিনটি হরিণ দেখল এবং তার গাড়ির গতি কমিয়ে দিল।’ অপশন (খ) সঠিক। তাছাড়া, inferior অর্থ অধস্তন, impressionable অর্থ অনুভূমিপ্রবণ এবং ductile অর্থ নমনীয়।"
+    },
+    {
+      "id": 58,
+      "subject": "English",
+      "question": "An unmarried woman is called ______.",
+      "options": [
+        "seamstress",
+        "bachelor",
+        "nurse",
+        "spinster"
+      ],
+      "correctIndex": 3,
+      "explanation": "অবিবাহিত মহিলাকে বলা হয় spinster (অবিবাহিত মহিলা; চিরকুমারী)। Seamstress অর্থ মহিলা দর্জি, bachelor অর্থ অবিবাহিত পুরুষ আর nurse অর্থ সেবিকা।"
+    },
+    {
+      "id": 59,
+      "subject": "English",
+      "question": "‘Bibliography’ means—",
+      "options": [
+        "History of books",
+        "Worshiper of books",
+        "List of books",
+        "Books of biology"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bibliography অর্থ কোনো একজন লেখক বা নির্দিষ্ট বিষয়ের গ্রন্থ ও রচনার তালিকা (list of books)।"
+    },
+    {
+      "id": 60,
+      "subject": "English",
+      "question": "What does the idiom ‘Tooth and nail’ means?",
+      "options": [
+        "terribly",
+        "with utmost effort",
+        "pleasantly",
+        "awfully"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tooth and nail (প্রাণপণ শক্তিতে) অর্থ with utmost effort (সর্বোচ্চ শক্তিপ্রয়োগে)। তাছাড়া terribly অর্থ ভীষণভাবে, pleasantly অর্থ সুন্দরভাবে, awfully অর্থ ভয়ংকরভাবে।"
+    }
+  ]
+}
